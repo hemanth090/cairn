@@ -1,6 +1,6 @@
 # Architecture
 
-Rune Notes is a native Rust desktop app built on the [`anomalyco/rune`](https://github.com/anomalyco/rune) UI framework. Rune is not a GPUI component library: it owns its element tree, layout, text and GPU renderer. This app therefore uses Rune's native application model, not GPUI.
+Cairn is a native Rust desktop app built on the [`anomalyco/rune`](https://github.com/anomalyco/rune) UI framework. Rune is not a GPUI component library: it owns its element tree, layout, text and GPU renderer. This app therefore uses Rune's native application model, not GPUI.
 
 ## Pinned dependencies
 
@@ -44,8 +44,8 @@ All Rune packages and the required `winit`, `sctk-adwaita`, `parley_engine`, `wg
 
 ## Storage
 
-- Vault default: `~/Documents/RuneNotes`, overridable with `RUNE_NOTES_VAULT` or `--vault <path>`.
-- First launch creates `inbox.md`, `keyboard-shortcuts.md` and a `.rune-notes-initialized` marker.
+- Vault default: `~/Documents/Cairn`, overridable with `CAIRN_VAULT` or `--vault <path>`.
+- First launch creates `inbox.md`, `keyboard-shortcuts.md` and a `.cairn-initialized` marker.
 - Notes are clean Markdown files. Spatial state lives in `.canvas.json`:
   ```json
   {
@@ -89,11 +89,11 @@ Documented bindings live in the generated `keyboard-shortcuts.md` note.
 - `--version` exits before GPU or window setup, so packagers and scripts can
   identify a build without a display.
 - A panic hook appends the panic payload, source location, version and backtrace
-  to `<platform log dir>/com.rune.notes/crash.log`. It then calls the default
+  to `<platform log dir>/com.cairn.notes/crash.log`. It then calls the default
   hook so terminal builds still print to stderr.
 - A malformed `config.json` is renamed to `config.corrupt-<unix-ms>.json` before
   defaults are written, so the user's previous settings remain recoverable.
 - `RUNE_DIRS_ROOT` moves config, logs, cache and state under one test root. QA
-  commands use it together with a temporary `RUNE_NOTES_VAULT`.
+  commands use it together with a temporary `CAIRN_VAULT`.
 - Released app bundles include `LICENSE`, `THIRD_PARTY_NOTICES.md` and the font
   licenses under `Contents/Resources/`.

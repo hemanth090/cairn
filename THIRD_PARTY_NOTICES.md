@@ -1,13 +1,13 @@
 # Third-party licenses
 
-Rune Notes is MIT licensed. This file lists the licenses of the Rust crates and
+Cairn is MIT licensed. This file lists the licenses of the Rust crates and
 bundled assets it uses. It is generated with `cargo about generate about.hbs`;
 do not edit it by hand.
 
 ## License overview
 
 - **Apache License 2.0** (310)
-- **MIT License** (121)
+- **MIT License** (116)
 - **Unicode License v3** (23)
 - **Mozilla Public License 2.0** (10)
 - **BSD 3-Clause &quot;New&quot; or &quot;Revised&quot; License** (5)
@@ -22,7 +22,7 @@ do not edit it by hand.
 
 Used by:
 
-- `adler2 2.0.1` — https://github.com/oyvindln/adler2
+- `adler2 2.0.1` (https://github.com/oyvindln/adler2)
 
 ```text
 Copyright (C) Jonas Schievink <jonasschievink@gmail.com>
@@ -44,7 +44,7 @@ OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 
 Used by:
 
-- `xkeysym 0.2.1` — https://github.com/notgull/xkeysym
+- `xkeysym 0.2.1` (https://github.com/notgull/xkeysym)
 
 ```text
 
@@ -256,7 +256,7 @@ Used by:
 
 Used by:
 
-- `cursor-icon 1.2.0` — https://github.com/rust-windowing/cursor-icon
+- `cursor-icon 1.2.0` (https://github.com/rust-windowing/cursor-icon)
 
 ```text
 
@@ -468,18 +468,18 @@ Used by:
 
 Used by:
 
-- `as-raw-xcb-connection 1.0.1` — https://github.com/psychon/as-raw-xcb-connection
-- `encoding_rs 0.8.44` — https://github.com/hsivonen/encoding_rs
-- `kurbo 0.11.3` — https://github.com/linebender/kurbo
-- `multiversion_no_op 1.0.0` — https://github.com/hsivonen/multiversion_no_op
-- `raw-window-metal 1.1.0` — https://github.com/rust-windowing/raw-window-metal
-- `siphasher 1.0.4` — https://github.com/jedisct1/rust-siphash
-- `static_assertions 1.1.0` — https://github.com/nvzqz/static-assertions-rs
-- `utf8_iter 1.1.0` — https://github.com/hsivonen/utf8_iter
-- `utf_types 1.0.0` — https://github.com/hsivonen/utf_types
-- `x11rb-protocol 0.13.2` — https://github.com/psychon/x11rb
-- `x11rb 0.13.2` — https://github.com/psychon/x11rb
-- `zeroize 1.9.2` — https://github.com/RustCrypto/utils
+- `as-raw-xcb-connection 1.0.1` (https://github.com/psychon/as-raw-xcb-connection)
+- `encoding_rs 0.8.44` (https://github.com/hsivonen/encoding_rs)
+- `kurbo 0.11.3` (https://github.com/linebender/kurbo)
+- `multiversion_no_op 1.0.0` (https://github.com/hsivonen/multiversion_no_op)
+- `raw-window-metal 1.1.0` (https://github.com/rust-windowing/raw-window-metal)
+- `siphasher 1.0.4` (https://github.com/jedisct1/rust-siphash)
+- `static_assertions 1.1.0` (https://github.com/nvzqz/static-assertions-rs)
+- `utf8_iter 1.1.0` (https://github.com/hsivonen/utf8_iter)
+- `utf_types 1.0.0` (https://github.com/hsivonen/utf_types)
+- `x11rb-protocol 0.13.2` (https://github.com/psychon/x11rb)
+- `x11rb 0.13.2` (https://github.com/psychon/x11rb)
+- `zeroize 1.9.2` (https://github.com/RustCrypto/utils)
 
 ```text
 
@@ -691,11 +691,11 @@ Used by:
 
 Used by:
 
-- `linux-raw-sys 0.12.1` — https://github.com/sunfishcode/linux-raw-sys
-- `linux-raw-sys 0.4.15` — https://github.com/sunfishcode/linux-raw-sys
-- `rustix 0.38.44` — https://github.com/bytecodealliance/rustix
-- `rustix 1.1.6` — https://github.com/bytecodealliance/rustix
-- `wasi 0.11.1+wasi-snapshot-preview1` — https://github.com/bytecodealliance/wasi
+- `linux-raw-sys 0.12.1` (https://github.com/sunfishcode/linux-raw-sys)
+- `linux-raw-sys 0.4.15` (https://github.com/sunfishcode/linux-raw-sys)
+- `rustix 0.38.44` (https://github.com/bytecodealliance/rustix)
+- `rustix 1.1.6` (https://github.com/bytecodealliance/rustix)
+- `wasi 0.11.1+wasi-snapshot-preview1` (https://github.com/bytecodealliance/wasi)
 
 ```text
 
@@ -925,7 +925,7 @@ Software.
 
 Used by:
 
-- `ar_archive_writer 0.5.5` — https://github.com/rust-lang/ar_archive_writer
+- `ar_archive_writer 0.5.5` (https://github.com/rust-lang/ar_archive_writer)
 
 ```text
                                  Apache License
@@ -1154,41 +1154,41 @@ Software.
 
 Used by:
 
-- `windows-collections 0.3.2` — https://github.com/microsoft/windows-rs
-- `windows-core 0.62.2` — https://github.com/microsoft/windows-rs
-- `windows-future 0.3.2` — https://github.com/microsoft/windows-rs
-- `windows-implement 0.60.2` — https://github.com/microsoft/windows-rs
-- `windows-interface 0.59.3` — https://github.com/microsoft/windows-rs
-- `windows-link 0.101.0` — https://github.com/microsoft/windows-rs
-- `windows-link 0.2.1` — https://github.com/microsoft/windows-rs
-- `windows-numerics 0.3.1` — https://github.com/microsoft/windows-rs
-- `windows-registry 0.6.1` — https://github.com/microsoft/windows-rs
-- `windows-result 0.4.1` — https://github.com/microsoft/windows-rs
-- `windows-strings 0.5.1` — https://github.com/microsoft/windows-rs
-- `windows-sys 0.101.0` — https://github.com/microsoft/windows-rs
-- `windows-sys 0.45.0` — https://github.com/microsoft/windows-rs
-- `windows-sys 0.52.0` — https://github.com/microsoft/windows-rs
-- `windows-sys 0.59.0` — https://github.com/microsoft/windows-rs
-- `windows-sys 0.61.2` — https://github.com/microsoft/windows-rs
-- `windows-targets 0.42.2` — https://github.com/microsoft/windows-rs
-- `windows-targets 0.52.6` — https://github.com/microsoft/windows-rs
-- `windows-threading 0.2.1` — https://github.com/microsoft/windows-rs
-- `windows 0.62.2` — https://github.com/microsoft/windows-rs
-- `windows_aarch64_gnullvm 0.42.2` — https://github.com/microsoft/windows-rs
-- `windows_aarch64_gnullvm 0.52.6` — https://github.com/microsoft/windows-rs
-- `windows_aarch64_msvc 0.42.2` — https://github.com/microsoft/windows-rs
-- `windows_aarch64_msvc 0.52.6` — https://github.com/microsoft/windows-rs
-- `windows_i686_gnu 0.42.2` — https://github.com/microsoft/windows-rs
-- `windows_i686_gnu 0.52.6` — https://github.com/microsoft/windows-rs
-- `windows_i686_gnullvm 0.52.6` — https://github.com/microsoft/windows-rs
-- `windows_i686_msvc 0.42.2` — https://github.com/microsoft/windows-rs
-- `windows_i686_msvc 0.52.6` — https://github.com/microsoft/windows-rs
-- `windows_x86_64_gnu 0.42.2` — https://github.com/microsoft/windows-rs
-- `windows_x86_64_gnu 0.52.6` — https://github.com/microsoft/windows-rs
-- `windows_x86_64_gnullvm 0.42.2` — https://github.com/microsoft/windows-rs
-- `windows_x86_64_gnullvm 0.52.6` — https://github.com/microsoft/windows-rs
-- `windows_x86_64_msvc 0.42.2` — https://github.com/microsoft/windows-rs
-- `windows_x86_64_msvc 0.52.6` — https://github.com/microsoft/windows-rs
+- `windows-collections 0.3.2` (https://github.com/microsoft/windows-rs)
+- `windows-core 0.62.2` (https://github.com/microsoft/windows-rs)
+- `windows-future 0.3.2` (https://github.com/microsoft/windows-rs)
+- `windows-implement 0.60.2` (https://github.com/microsoft/windows-rs)
+- `windows-interface 0.59.3` (https://github.com/microsoft/windows-rs)
+- `windows-link 0.101.0` (https://github.com/microsoft/windows-rs)
+- `windows-link 0.2.1` (https://github.com/microsoft/windows-rs)
+- `windows-numerics 0.3.1` (https://github.com/microsoft/windows-rs)
+- `windows-registry 0.6.1` (https://github.com/microsoft/windows-rs)
+- `windows-result 0.4.1` (https://github.com/microsoft/windows-rs)
+- `windows-strings 0.5.1` (https://github.com/microsoft/windows-rs)
+- `windows-sys 0.101.0` (https://github.com/microsoft/windows-rs)
+- `windows-sys 0.45.0` (https://github.com/microsoft/windows-rs)
+- `windows-sys 0.52.0` (https://github.com/microsoft/windows-rs)
+- `windows-sys 0.59.0` (https://github.com/microsoft/windows-rs)
+- `windows-sys 0.61.2` (https://github.com/microsoft/windows-rs)
+- `windows-targets 0.42.2` (https://github.com/microsoft/windows-rs)
+- `windows-targets 0.52.6` (https://github.com/microsoft/windows-rs)
+- `windows-threading 0.2.1` (https://github.com/microsoft/windows-rs)
+- `windows 0.62.2` (https://github.com/microsoft/windows-rs)
+- `windows_aarch64_gnullvm 0.42.2` (https://github.com/microsoft/windows-rs)
+- `windows_aarch64_gnullvm 0.52.6` (https://github.com/microsoft/windows-rs)
+- `windows_aarch64_msvc 0.42.2` (https://github.com/microsoft/windows-rs)
+- `windows_aarch64_msvc 0.52.6` (https://github.com/microsoft/windows-rs)
+- `windows_i686_gnu 0.42.2` (https://github.com/microsoft/windows-rs)
+- `windows_i686_gnu 0.52.6` (https://github.com/microsoft/windows-rs)
+- `windows_i686_gnullvm 0.52.6` (https://github.com/microsoft/windows-rs)
+- `windows_i686_msvc 0.42.2` (https://github.com/microsoft/windows-rs)
+- `windows_i686_msvc 0.52.6` (https://github.com/microsoft/windows-rs)
+- `windows_x86_64_gnu 0.42.2` (https://github.com/microsoft/windows-rs)
+- `windows_x86_64_gnu 0.52.6` (https://github.com/microsoft/windows-rs)
+- `windows_x86_64_gnullvm 0.42.2` (https://github.com/microsoft/windows-rs)
+- `windows_x86_64_gnullvm 0.52.6` (https://github.com/microsoft/windows-rs)
+- `windows_x86_64_msvc 0.42.2` (https://github.com/microsoft/windows-rs)
+- `windows_x86_64_msvc 0.52.6` (https://github.com/microsoft/windows-rs)
 
 ```text
                                  Apache License
@@ -1399,8 +1399,8 @@ Used by:
 
 Used by:
 
-- `zerocopy-derive 0.8.66` — https://github.com/google/zerocopy
-- `zerocopy 0.8.66` — https://github.com/google/zerocopy
+- `zerocopy-derive 0.8.66` (https://github.com/google/zerocopy)
+- `zerocopy 0.8.66` (https://github.com/google/zerocopy)
 
 ```text
                                  Apache License
@@ -1612,7 +1612,7 @@ Used by:
 
 Used by:
 
-- `web-time 1.1.0` — https://github.com/daxpedda/web-time
+- `web-time 1.1.0` (https://github.com/daxpedda/web-time)
 
 ```text
                                  Apache License
@@ -1823,8 +1823,8 @@ Used by:
 
 Used by:
 
-- `moxcms 0.8.1` — https://github.com/awxkee/moxcms.git
-- `pxfm 0.1.30` — https://github.com/awxkee/pxfm
+- `moxcms 0.8.1` (https://github.com/awxkee/moxcms.git)
+- `pxfm 0.1.30` (https://github.com/awxkee/pxfm)
 
 ```text
                                  Apache License
@@ -2035,9 +2035,9 @@ Used by:
 
 Used by:
 
-- `codespan-reporting 0.13.1` — https://github.com/brendanzab/codespan
-- `zune-core 0.5.4` — https://github.com/etemesi254/zune-image
-- `zune-jpeg 0.5.15` — https://github.com/etemesi254/zune-image/tree/dev/crates/zune-jpeg
+- `codespan-reporting 0.13.1` (https://github.com/brendanzab/codespan)
+- `zune-core 0.5.4` (https://github.com/etemesi254/zune-image)
+- `zune-jpeg 0.5.15` (https://github.com/etemesi254/zune-image/tree/dev/crates/zune-jpeg)
 
 ```text
                                  Apache License
@@ -2248,9 +2248,9 @@ Used by:
 
 Used by:
 
-- `toml_datetime 1.1.3+spec-1.1.0` — https://github.com/toml-rs/toml
-- `toml_edit 0.25.21+spec-1.1.0` — https://github.com/toml-rs/toml
-- `toml_parser 1.1.7+spec-1.1.0` — https://github.com/toml-rs/toml
+- `toml_datetime 1.1.3+spec-1.1.0` (https://github.com/toml-rs/toml)
+- `toml_edit 0.25.21+spec-1.1.0` (https://github.com/toml-rs/toml)
+- `toml_parser 1.1.7+spec-1.1.0` (https://github.com/toml-rs/toml)
 
 ```text
                                  Apache License
@@ -2462,14 +2462,14 @@ Used by:
 
 Used by:
 
-- `crc32fast 1.5.6` — https://github.com/srijs/rust-crc32fast
-- `foreign-types-macros 0.2.4` — https://github.com/sfackler/foreign-types
-- `foreign-types-shared 0.3.1` — https://github.com/sfackler/foreign-types
-- `foreign-types 0.5.0` — https://github.com/sfackler/foreign-types
-- `hex 0.4.3` — https://github.com/KokaKiwi/rust-hex
-- `jni-sys 0.3.1` — https://github.com/jni-rs/jni-sys
-- `jni-sys 0.4.1` — https://github.com/jni-rs/jni-sys
-- `quick-error 2.0.1` — http://github.com/tailhook/quick-error
+- `crc32fast 1.5.6` (https://github.com/srijs/rust-crc32fast)
+- `foreign-types-macros 0.2.4` (https://github.com/sfackler/foreign-types)
+- `foreign-types-shared 0.3.1` (https://github.com/sfackler/foreign-types)
+- `foreign-types 0.5.0` (https://github.com/sfackler/foreign-types)
+- `hex 0.4.3` (https://github.com/KokaKiwi/rust-hex)
+- `jni-sys 0.3.1` (https://github.com/jni-rs/jni-sys)
+- `jni-sys 0.4.1` (https://github.com/jni-rs/jni-sys)
+- `quick-error 2.0.1` (http://github.com/tailhook/quick-error)
 
 ```text
                                  Apache License
@@ -2681,7 +2681,7 @@ Used by:
 
 Used by:
 
-- `async-broadcast 0.7.2` — https://github.com/smol-rs/async-broadcast
+- `async-broadcast 0.7.2` (https://github.com/smol-rs/async-broadcast)
 
 ```text
                                  Apache License
@@ -3080,11 +3080,11 @@ specific language governing permissions and limitations under the License.
 
 Used by:
 
-- `futures-core 0.3.34` — https://github.com/rust-lang/futures-rs
-- `futures-io 0.3.34` — https://github.com/rust-lang/futures-rs
-- `futures-macro 0.3.34` — https://github.com/rust-lang/futures-rs
-- `futures-task 0.3.34` — https://github.com/rust-lang/futures-rs
-- `futures-util 0.3.34` — https://github.com/rust-lang/futures-rs
+- `futures-core 0.3.34` (https://github.com/rust-lang/futures-rs)
+- `futures-io 0.3.34` (https://github.com/rust-lang/futures-rs)
+- `futures-macro 0.3.34` (https://github.com/rust-lang/futures-rs)
+- `futures-task 0.3.34` (https://github.com/rust-lang/futures-rs)
+- `futures-util 0.3.34` (https://github.com/rust-lang/futures-rs)
 
 ```text
                               Apache License
@@ -3296,7 +3296,7 @@ limitations under the License.
 
 Used by:
 
-- `gpu-allocator 0.28.0` — https://github.com/Traverse-Research/gpu-allocator
+- `gpu-allocator 0.28.0` (https://github.com/Traverse-Research/gpu-allocator)
 
 ```text
                               Apache License
@@ -3507,7 +3507,7 @@ limitations under the License.
 
 Used by:
 
-- `notify-types 2.3.1` — https://github.com/notify-rs/notify.git
+- `notify-types 2.3.1` (https://github.com/notify-rs/notify.git)
 
 ```text
                               Apache License
@@ -3718,7 +3718,7 @@ limitations under the License.
 
 Used by:
 
-- `memmap2 0.9.12` — https://github.com/RazrFalcon/memmap2-rs
+- `memmap2 0.9.12` (https://github.com/RazrFalcon/memmap2-rs)
 
 ```text
                               Apache License
@@ -3929,9 +3929,9 @@ limitations under the License.
 
 Used by:
 
-- `core_detect 1.0.0` — https://github.com/thomcc/core_detect
-- `gif 0.14.2` — https://github.com/image-rs/image-gif
-- `weezl 0.1.12` — https://github.com/image-rs/weezl
+- `core_detect 1.0.0` (https://github.com/thomcc/core_detect)
+- `gif 0.14.2` (https://github.com/image-rs/image-gif)
+- `weezl 0.1.12` (https://github.com/image-rs/weezl)
 
 ```text
                               Apache License
@@ -4141,110 +4141,110 @@ limitations under the License.
 
 Used by:
 
-- `ahash 0.8.15` — https://github.com/tkaitchuck/ahash
-- `arrayvec 0.7.9` — https://github.com/bluss/arrayvec
-- `async-channel 2.5.0` — https://github.com/smol-rs/async-channel
-- `async-executor 1.14.1` — https://github.com/smol-rs/async-executor
-- `async-io 2.6.0` — https://github.com/smol-rs/async-io
-- `async-lock 3.5.0` — https://github.com/smol-rs/async-lock
-- `async-process 2.5.0` — https://github.com/smol-rs/async-process
-- `async-signal 0.2.14` — https://github.com/smol-rs/async-signal
-- `async-task 4.8.0` — https://github.com/smol-rs/async-task
-- `atomic-waker 1.1.2` — https://github.com/smol-rs/atomic-waker
-- `autocfg 1.5.1` — https://github.com/cuviper/autocfg
-- `base64 0.22.1` — https://github.com/marshallpierce/rust-base64
-- `bitflags 1.3.2` — https://github.com/bitflags/bitflags
-- `bitflags 2.13.2` — https://github.com/bitflags/bitflags
-- `blocking 1.7.0` — https://github.com/smol-rs/blocking
-- `bumpalo 3.20.4` — https://github.com/fitzgen/bumpalo
-- `cc 1.12.0` — https://github.com/rust-lang/cc-rs
-- `cfg-if 1.0.5` — https://github.com/rust-lang/cfg-if
-- `concurrent-queue 2.5.0` — https://github.com/smol-rs/concurrent-queue
-- `core-foundation-sys 0.8.7` — https://github.com/servo/core-foundation-rs
-- `core-foundation 0.9.4` — https://github.com/servo/core-foundation-rs
-- `core-graphics-types 0.1.3` — https://github.com/servo/core-foundation-rs
-- `core-graphics 0.23.2` — https://github.com/servo/core-foundation-rs
-- `crossbeam-utils 0.8.23` — https://github.com/crossbeam-rs/crossbeam
-- `data-url 0.3.2` — https://github.com/servo/rust-url
-- `displaydoc 0.2.7` — https://github.com/yaahc/displaydoc
-- `equivalent 1.0.3` — https://github.com/indexmap-rs/equivalent
-- `errno 0.3.15` — https://github.com/lambda-fairy/rust-errno
-- `event-listener-strategy 0.5.4` — https://github.com/smol-rs/event-listener-strategy
-- `event-listener 5.4.2` — https://github.com/smol-rs/event-listener
-- `fastrand 2.5.0` — https://github.com/smol-rs/fastrand
-- `find-msvc-tools 0.1.16` — https://github.com/rust-lang/cc-rs
-- `fixedbitset 0.5.9` — https://github.com/petgraph/fixedbitset
-- `flate2 1.1.11` — https://github.com/rust-lang/flate2-rs
-- `fontique 0.12.0` — https://github.com/linebender/parley
-- `futures-lite 2.7.0` — https://github.com/smol-rs/futures-lite
-- `gethostname 1.1.0` — https://codeberg.org/swsnr/gethostname.rs.git
-- `hashbrown 0.15.5` — https://github.com/rust-lang/hashbrown
-- `hashbrown 0.16.1` — https://github.com/rust-lang/hashbrown
-- `hashbrown 0.17.2` — https://github.com/rust-lang/hashbrown
-- `hermit-abi 0.5.3` — https://github.com/hermit-os/hermit-rs
-- `indexmap 2.14.2` — https://github.com/indexmap-rs/indexmap
-- `jni 0.21.1` — https://github.com/jni-rs/jni-rs
-- `jobserver 0.1.35` — https://github.com/rust-lang/jobserver-rs
-- `jpeg-decoder 0.3.2` — https://github.com/image-rs/jpeg-decoder
-- `js-sys 0.3.107` — https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/js-sys
-- `khronos-egl 6.0.0` — https://github.com/timothee-haudebourg/khronos-egl
-- `lazy_static 1.5.1` — https://github.com/rust-lang-nursery/lazy-static.rs
-- `linux-raw-sys 0.12.1` — https://github.com/sunfishcode/linux-raw-sys
-- `linux-raw-sys 0.4.15` — https://github.com/sunfishcode/linux-raw-sys
-- `lock_api 0.4.14` — https://github.com/Amanieu/parking_lot
-- `log 0.4.35` — https://github.com/rust-lang/log
-- `num-traits 0.2.19` — https://github.com/rust-num/num-traits
-- `object 0.39.1` — https://github.com/gimli-rs/object
-- `once_cell 1.21.4` — https://github.com/matklad/once_cell
-- `ordered-stream 0.2.0` — https://github.com/danieldg/ordered-stream
-- `parking 2.2.1` — https://github.com/smol-rs/parking
-- `parking_lot 0.12.5` — https://github.com/Amanieu/parking_lot
-- `parking_lot_core 0.9.12` — https://github.com/Amanieu/parking_lot
-- `parlance 0.1.2` — https://github.com/linebender/parley
-- `parley 0.12.0` — https://github.com/linebender/parley
-- `parley_data 0.12.0` — https://github.com/linebender/parley
-- `percent-encoding 2.3.2` — https://github.com/servo/rust-url/
-- `petgraph 0.8.3` — https://github.com/petgraph/petgraph
-- `piper 0.2.5` — https://github.com/smol-rs/piper
-- `pkg-config 0.3.34` — https://github.com/rust-lang/pkg-config-rs
-- `plain 0.2.3` — https://github.com/randomites/plain
-- `png 0.17.16` — https://github.com/image-rs/image-png
-- `png 0.18.1` — https://github.com/image-rs/image-png
-- `polling 3.12.0` — https://github.com/smol-rs/polling
-- `pollster 1.0.3` — https://github.com/zesterer/pollster
-- `renderdoc-sys 1.1.0` — https://github.com/ebkalderon/renderdoc-rs
-- `roxmltree 0.20.0` — https://github.com/RazrFalcon/roxmltree
-- `roxmltree 0.21.2` — https://github.com/RazrFalcon/roxmltree
-- `rustc-demangle 0.1.28` — https://github.com/rust-lang/rustc-demangle
-- `rustc-hash 1.1.0` — https://github.com/rust-lang-nursery/rustc-hash
-- `rustc_version 0.4.1` — https://github.com/djc/rustc-version-rs
-- `rustix 0.38.44` — https://github.com/bytecodealliance/rustix
-- `rustix 1.1.6` — https://github.com/bytecodealliance/rustix
-- `scoped-tls 1.0.1` — https://github.com/alexcrichton/scoped-tls
-- `scopeguard 1.2.0` — https://github.com/bluss/scopeguard
-- `signal-hook-registry 1.4.8` — https://github.com/vorner/signal-hook
-- `simd_cesu8 1.2.0` — https://github.com/seancroach/simd_cesu8
-- `simplecss 0.2.2` — https://github.com/linebender/simplecss
-- `smallvec 1.16.6` — https://github.com/smallvec/smallvec
-- `smol_str 0.2.2` — https://github.com/rust-analyzer/smol_str
-- `stable_deref_trait 1.2.1` — https://github.com/storyyeller/stable_deref_trait
-- `stacker 0.1.25` — https://github.com/rust-lang/stacker
-- `svgtypes 0.15.3` — https://github.com/linebender/svgtypes
-- `tempfile 3.27.0` — https://github.com/Stebalien/tempfile
-- `ttf-parser 0.25.1` — https://github.com/harfbuzz/ttf-parser
-- `unicase 2.10.0` — https://github.com/seanmonstar/unicase
-- `unicode-segmentation 1.13.3` — https://github.com/unicode-rs/unicode-segmentation
-- `unicode-width 0.2.3` — https://github.com/unicode-rs/unicode-width
-- `uuid 1.29.3` — https://github.com/uuid-rs/uuid
-- `version_check 0.9.5` — https://github.com/SergioBenitez/version_check
-- `wasi 0.11.1+wasi-snapshot-preview1` — https://github.com/bytecodealliance/wasi
-- `wasm-bindgen-futures 0.4.80` — https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/futures
-- `wasm-bindgen-macro-support 0.2.130` — https://github.com/wasm-bindgen/wasm-bindgen/tree/main/crates/macro-support
-- `wasm-bindgen-macro 0.2.130` — https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/macro
-- `wasm-bindgen-shared 0.2.130` — https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/shared
-- `wasm-bindgen 0.2.130` — https://github.com/wasm-bindgen/wasm-bindgen
-- `web-sys 0.3.107` — https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/web-sys
-- `wl-clipboard-rs 0.9.5` — https://github.com/YaLTeR/wl-clipboard-rs
+- `ahash 0.8.15` (https://github.com/tkaitchuck/ahash)
+- `arrayvec 0.7.9` (https://github.com/bluss/arrayvec)
+- `async-channel 2.5.0` (https://github.com/smol-rs/async-channel)
+- `async-executor 1.14.1` (https://github.com/smol-rs/async-executor)
+- `async-io 2.6.0` (https://github.com/smol-rs/async-io)
+- `async-lock 3.5.0` (https://github.com/smol-rs/async-lock)
+- `async-process 2.5.0` (https://github.com/smol-rs/async-process)
+- `async-signal 0.2.14` (https://github.com/smol-rs/async-signal)
+- `async-task 4.8.0` (https://github.com/smol-rs/async-task)
+- `atomic-waker 1.1.2` (https://github.com/smol-rs/atomic-waker)
+- `autocfg 1.5.1` (https://github.com/cuviper/autocfg)
+- `base64 0.22.1` (https://github.com/marshallpierce/rust-base64)
+- `bitflags 1.3.2` (https://github.com/bitflags/bitflags)
+- `bitflags 2.13.2` (https://github.com/bitflags/bitflags)
+- `blocking 1.7.0` (https://github.com/smol-rs/blocking)
+- `bumpalo 3.20.4` (https://github.com/fitzgen/bumpalo)
+- `cc 1.12.0` (https://github.com/rust-lang/cc-rs)
+- `cfg-if 1.0.5` (https://github.com/rust-lang/cfg-if)
+- `concurrent-queue 2.5.0` (https://github.com/smol-rs/concurrent-queue)
+- `core-foundation-sys 0.8.7` (https://github.com/servo/core-foundation-rs)
+- `core-foundation 0.9.4` (https://github.com/servo/core-foundation-rs)
+- `core-graphics-types 0.1.3` (https://github.com/servo/core-foundation-rs)
+- `core-graphics 0.23.2` (https://github.com/servo/core-foundation-rs)
+- `crossbeam-utils 0.8.23` (https://github.com/crossbeam-rs/crossbeam)
+- `data-url 0.3.2` (https://github.com/servo/rust-url)
+- `displaydoc 0.2.7` (https://github.com/yaahc/displaydoc)
+- `equivalent 1.0.3` (https://github.com/indexmap-rs/equivalent)
+- `errno 0.3.15` (https://github.com/lambda-fairy/rust-errno)
+- `event-listener-strategy 0.5.4` (https://github.com/smol-rs/event-listener-strategy)
+- `event-listener 5.4.2` (https://github.com/smol-rs/event-listener)
+- `fastrand 2.5.0` (https://github.com/smol-rs/fastrand)
+- `find-msvc-tools 0.1.16` (https://github.com/rust-lang/cc-rs)
+- `fixedbitset 0.5.9` (https://github.com/petgraph/fixedbitset)
+- `flate2 1.1.11` (https://github.com/rust-lang/flate2-rs)
+- `fontique 0.12.0` (https://github.com/linebender/parley)
+- `futures-lite 2.7.0` (https://github.com/smol-rs/futures-lite)
+- `gethostname 1.1.0` (https://codeberg.org/swsnr/gethostname.rs.git)
+- `hashbrown 0.15.5` (https://github.com/rust-lang/hashbrown)
+- `hashbrown 0.16.1` (https://github.com/rust-lang/hashbrown)
+- `hashbrown 0.17.2` (https://github.com/rust-lang/hashbrown)
+- `hermit-abi 0.5.3` (https://github.com/hermit-os/hermit-rs)
+- `indexmap 2.14.2` (https://github.com/indexmap-rs/indexmap)
+- `jni 0.21.1` (https://github.com/jni-rs/jni-rs)
+- `jobserver 0.1.35` (https://github.com/rust-lang/jobserver-rs)
+- `jpeg-decoder 0.3.2` (https://github.com/image-rs/jpeg-decoder)
+- `js-sys 0.3.107` (https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/js-sys)
+- `khronos-egl 6.0.0` (https://github.com/timothee-haudebourg/khronos-egl)
+- `lazy_static 1.5.1` (https://github.com/rust-lang-nursery/lazy-static.rs)
+- `linux-raw-sys 0.12.1` (https://github.com/sunfishcode/linux-raw-sys)
+- `linux-raw-sys 0.4.15` (https://github.com/sunfishcode/linux-raw-sys)
+- `lock_api 0.4.14` (https://github.com/Amanieu/parking_lot)
+- `log 0.4.35` (https://github.com/rust-lang/log)
+- `num-traits 0.2.19` (https://github.com/rust-num/num-traits)
+- `object 0.39.1` (https://github.com/gimli-rs/object)
+- `once_cell 1.21.4` (https://github.com/matklad/once_cell)
+- `ordered-stream 0.2.0` (https://github.com/danieldg/ordered-stream)
+- `parking 2.2.1` (https://github.com/smol-rs/parking)
+- `parking_lot 0.12.5` (https://github.com/Amanieu/parking_lot)
+- `parking_lot_core 0.9.12` (https://github.com/Amanieu/parking_lot)
+- `parlance 0.1.2` (https://github.com/linebender/parley)
+- `parley 0.12.0` (https://github.com/linebender/parley)
+- `parley_data 0.12.0` (https://github.com/linebender/parley)
+- `percent-encoding 2.3.2` (https://github.com/servo/rust-url/)
+- `petgraph 0.8.3` (https://github.com/petgraph/petgraph)
+- `piper 0.2.5` (https://github.com/smol-rs/piper)
+- `pkg-config 0.3.34` (https://github.com/rust-lang/pkg-config-rs)
+- `plain 0.2.3` (https://github.com/randomites/plain)
+- `png 0.17.16` (https://github.com/image-rs/image-png)
+- `png 0.18.1` (https://github.com/image-rs/image-png)
+- `polling 3.12.0` (https://github.com/smol-rs/polling)
+- `pollster 1.0.3` (https://github.com/zesterer/pollster)
+- `renderdoc-sys 1.1.0` (https://github.com/ebkalderon/renderdoc-rs)
+- `roxmltree 0.20.0` (https://github.com/RazrFalcon/roxmltree)
+- `roxmltree 0.21.2` (https://github.com/RazrFalcon/roxmltree)
+- `rustc-demangle 0.1.28` (https://github.com/rust-lang/rustc-demangle)
+- `rustc-hash 1.1.0` (https://github.com/rust-lang-nursery/rustc-hash)
+- `rustc_version 0.4.1` (https://github.com/djc/rustc-version-rs)
+- `rustix 0.38.44` (https://github.com/bytecodealliance/rustix)
+- `rustix 1.1.6` (https://github.com/bytecodealliance/rustix)
+- `scoped-tls 1.0.1` (https://github.com/alexcrichton/scoped-tls)
+- `scopeguard 1.2.0` (https://github.com/bluss/scopeguard)
+- `signal-hook-registry 1.4.8` (https://github.com/vorner/signal-hook)
+- `simd_cesu8 1.2.0` (https://github.com/seancroach/simd_cesu8)
+- `simplecss 0.2.2` (https://github.com/linebender/simplecss)
+- `smallvec 1.16.6` (https://github.com/smallvec/smallvec)
+- `smol_str 0.2.2` (https://github.com/rust-analyzer/smol_str)
+- `stable_deref_trait 1.2.1` (https://github.com/storyyeller/stable_deref_trait)
+- `stacker 0.1.25` (https://github.com/rust-lang/stacker)
+- `svgtypes 0.15.3` (https://github.com/linebender/svgtypes)
+- `tempfile 3.27.0` (https://github.com/Stebalien/tempfile)
+- `ttf-parser 0.25.1` (https://github.com/harfbuzz/ttf-parser)
+- `unicase 2.10.0` (https://github.com/seanmonstar/unicase)
+- `unicode-segmentation 1.13.3` (https://github.com/unicode-rs/unicode-segmentation)
+- `unicode-width 0.2.3` (https://github.com/unicode-rs/unicode-width)
+- `uuid 1.29.3` (https://github.com/uuid-rs/uuid)
+- `version_check 0.9.5` (https://github.com/SergioBenitez/version_check)
+- `wasi 0.11.1+wasi-snapshot-preview1` (https://github.com/bytecodealliance/wasi)
+- `wasm-bindgen-futures 0.4.80` (https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/futures)
+- `wasm-bindgen-macro-support 0.2.130` (https://github.com/wasm-bindgen/wasm-bindgen/tree/main/crates/macro-support)
+- `wasm-bindgen-macro 0.2.130` (https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/macro)
+- `wasm-bindgen-shared 0.2.130` (https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/shared)
+- `wasm-bindgen 0.2.130` (https://github.com/wasm-bindgen/wasm-bindgen)
+- `web-sys 0.3.107` (https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/web-sys)
+- `wl-clipboard-rs 0.9.5` (https://github.com/YaLTeR/wl-clipboard-rs)
 
 ```text
                               Apache License
@@ -4455,10 +4455,10 @@ limitations under the License.
 
 Used by:
 
-- `bit-set 0.10.0` — https://github.com/contain-rs/bit-set
-- `bit-vec 0.9.1` — https://github.com/contain-rs/bit-vec
-- `downcast-rs 1.2.1` — https://github.com/marcianx/downcast-rs
-- `presser 0.3.1` — https://github.com/EmbarkStudios/presser
+- `bit-set 0.10.0` (https://github.com/contain-rs/bit-set)
+- `bit-vec 0.9.1` (https://github.com/contain-rs/bit-vec)
+- `downcast-rs 1.2.1` (https://github.com/marcianx/downcast-rs)
+- `presser 0.3.1` (https://github.com/EmbarkStudios/presser)
 
 ```text
                               Apache License
@@ -4669,7 +4669,7 @@ limitations under the License.
 
 Used by:
 
-- `cpufeatures 0.3.1` — https://github.com/RustCrypto/utils
+- `cpufeatures 0.3.1` (https://github.com/RustCrypto/utils)
 
 ```text
                               Apache License
@@ -4880,7 +4880,7 @@ limitations under the License.
 
 Used by:
 
-- `console_error_panic_hook 0.1.7` — https://github.com/rustwasm/console_error_panic_hook
+- `console_error_panic_hook 0.1.7` (https://github.com/rustwasm/console_error_panic_hook)
 
 ```text
                               Apache License
@@ -5091,7 +5091,7 @@ limitations under the License.
 
 Used by:
 
-- `getrandom 0.4.3` — https://github.com/rust-random/getrandom
+- `getrandom 0.4.3` (https://github.com/rust-random/getrandom)
 
 ```text
                               Apache License
@@ -5302,7 +5302,7 @@ limitations under the License.
 
 Used by:
 
-- `proc-macro-crate 3.5.0` — https://github.com/bkchr/proc-macro-crate
+- `proc-macro-crate 3.5.0` (https://github.com/bkchr/proc-macro-crate)
 
 ```text
                               Apache License
@@ -5513,8 +5513,8 @@ limitations under the License.
 
 Used by:
 
-- `async-recursion 1.2.0` — https://github.com/dcchut/async-recursion
-- `glow 0.17.0` — https://github.com/grovesNL/glow
+- `async-recursion 1.2.0` (https://github.com/dcchut/async-recursion)
+- `glow 0.17.0` (https://github.com/grovesNL/glow)
 
 ```text
                               Apache License
@@ -5724,7 +5724,7 @@ limitations under the License.
 
 Used by:
 
-- `zeno 0.3.3` — https://github.com/dfrg/zeno
+- `zeno 0.3.3` (https://github.com/dfrg/zeno)
 
 ```text
                               Apache License
@@ -5935,7 +5935,7 @@ limitations under the License.
 
 Used by:
 
-- `psm 0.1.32` — https://github.com/rust-lang/stacker/
+- `psm 0.1.32` (https://github.com/rust-lang/stacker/)
 
 ```text
                              Apache License
@@ -6146,9 +6146,9 @@ limitations under the License.
 
 Used by:
 
-- `font-types 0.12.7` — https://github.com/googlefonts/fontations
-- `read-fonts 0.41.0` — https://github.com/googlefonts/fontations
-- `skrifa 0.44.0` — https://github.com/googlefonts/fontations
+- `font-types 0.12.7` (https://github.com/googlefonts/fontations)
+- `read-fonts 0.41.0` (https://github.com/googlefonts/fontations)
+- `skrifa 0.44.0` (https://github.com/googlefonts/fontations)
 
 ```text
 Apache License
@@ -6225,7 +6225,7 @@ limitations under the License.
 
 Used by:
 
-- `enumflags2 0.7.12` — https://github.com/meithecatte/enumflags2
+- `enumflags2 0.7.12` (https://github.com/meithecatte/enumflags2)
 
 ```text
 Apache License
@@ -6303,7 +6303,7 @@ limitations under the License.
 
 Used by:
 
-- `enumflags2_derive 0.7.12` — https://github.com/meithecatte/enumflags2
+- `enumflags2_derive 0.7.12` (https://github.com/meithecatte/enumflags2)
 
 ```text
 Apache License
@@ -6381,7 +6381,7 @@ limitations under the License.
 
 Used by:
 
-- `ash 0.38.0+1.3.281` — https://github.com/ash-rs/ash
+- `ash 0.38.0+1.3.281` (https://github.com/ash-rs/ash)
 
 ```text
 Apache License
@@ -6458,9 +6458,9 @@ limitations under the License.
 
 Used by:
 
-- `atspi-common 0.13.0` — https://github.com/odilia-app/atspi
-- `atspi-proxies 0.13.0` — https://github.com/odilia-app/atspi
-- `atspi 0.29.0` — https://github.com/odilia-app/atspi
+- `atspi-common 0.13.0` (https://github.com/odilia-app/atspi)
+- `atspi-proxies 0.13.0` (https://github.com/odilia-app/atspi)
+- `atspi 0.29.0` (https://github.com/odilia-app/atspi)
 
 ```text
 Apache License
@@ -6671,7 +6671,7 @@ Apache License
 
 Used by:
 
-- `glutin_wgl_sys 0.6.1` — https://github.com/rust-windowing/glutin
+- `glutin_wgl_sys 0.6.1` (https://github.com/rust-windowing/glutin)
 
 ```text
 Apache License
@@ -6882,8 +6882,8 @@ Apache License
 
 Used by:
 
-- `winit 0.30.13` — https://github.com/rust-windowing/winit
-- `dpi 0.1.2` — https://github.com/rust-windowing/winit
+- `winit 0.30.13` (https://github.com/rust-windowing/winit)
+- `dpi 0.1.2` (https://github.com/rust-windowing/winit)
 
 ```text
 Apache License
@@ -7093,8 +7093,8 @@ Apache License
 
 Used by:
 
-- `bytemuck 1.25.2` — https://github.com/Lokathor/bytemuck
-- `bytemuck_derive 1.12.1` — https://github.com/Lokathor/bytemuck
+- `bytemuck 1.25.2` (https://github.com/Lokathor/bytemuck)
+- `bytemuck_derive 1.12.1` (https://github.com/Lokathor/bytemuck)
 
 ```text
 Apache License
@@ -7165,99 +7165,99 @@ limitations under the License.
 
 Used by:
 
-- `accesskit_atspi_common 0.21.1` — https://github.com/AccessKit/accesskit
-- `accesskit_macos 0.27.2` — https://github.com/AccessKit/accesskit
-- `accesskit_unix 0.24.1` — https://github.com/AccessKit/accesskit
-- `accesskit_windows 0.35.2` — https://github.com/AccessKit/accesskit
-- `naga 30.0.1` — https://github.com/gfx-rs/wgpu
-- `parley_engine 0.12.0` — https://github.com/linebender/parley
-- `wgpu-hal 30.0.1` — https://github.com/gfx-rs/wgpu
-- `ab_glyph 0.2.32` — https://github.com/alexheretic/ab-glyph
-- `ab_glyph_rasterizer 0.1.10` — https://github.com/alexheretic/ab-glyph
-- `accesskit 0.25.2` — https://github.com/AccessKit/accesskit
-- `accesskit_android 0.9.1` — https://github.com/AccessKit/accesskit
-- `accesskit_consumer 0.39.2` — https://github.com/AccessKit/accesskit
-- `allocator-api2 0.2.22` — https://github.com/zakarumych/allocator-api2
-- `android-activity 0.6.1` — https://github.com/rust-mobile/android-activity
-- `android_system_properties 0.1.7` — https://github.com/nical/android_system_properties
-- `arboard 3.7.0` — https://github.com/1Password/arboard
-- `async-trait 0.1.92` — https://github.com/dtolnay/async-trait
-- `blake3 1.8.9` — https://github.com/BLAKE3-team/BLAKE3
-- `cesu8 1.1.0` — https://github.com/emk/cesu8-rs
-- `constant_time_eq 0.6.2` — https://codeberg.org/cesarb/constant_time_eq
-- `document-features 0.2.12` — https://github.com/slint-ui/document-features
-- `fdeflate 0.3.7` — https://github.com/image-rs/fdeflate
-- `gl_generator 0.14.0` — https://github.com/brendanzab/gl-rs/
-- `half 2.7.1` — https://github.com/VoidStarKat/half-rs
-- `image-webp 0.2.5` — https://github.com/image-rs/image-webp
-- `image 0.25.10` — https://github.com/image-rs/image
-- `itoa 1.0.19` — https://github.com/dtolnay/itoa
-- `jni-macros 0.22.4` — https://github.com/jni-rs/jni-rs
-- `jni-sys-macros 0.4.1` — https://github.com/jni-rs/jni-sys
-- `jni 0.22.4` — https://github.com/jni-rs/jni-rs
-- `khronos_api 3.1.0` — https://github.com/brendanzab/gl-rs/
-- `libc 0.2.191` — https://github.com/rust-lang/libc
-- `linebender_resource_handle 0.1.1` — https://github.com/linebender/raw_resource_handle
-- `litrs 1.1.0` — https://github.com/LukasKalbertodt/litrs
-- `miniz_oxide 0.8.9` — https://github.com/Frommi/miniz_oxide/tree/master/miniz_oxide
-- `miniz_oxide 0.9.1` — https://github.com/Frommi/miniz_oxide/tree/master/miniz_oxide
-- `naga-types 30.0.2` — https://github.com/gfx-rs/wgpu
-- `ndk-context 0.1.1` — https://github.com/rust-windowing/android-ndk-rs
-- `ndk-sys 0.6.0+11769913` — https://github.com/rust-mobile/ndk
-- `ndk 0.9.0` — https://github.com/rust-mobile/ndk
-- `num_enum 0.7.6` — https://github.com/illicitonion/num_enum
-- `num_enum_derive 0.7.6` — https://github.com/illicitonion/num_enum
-- `objc2-app-kit 0.3.2` — https://github.com/madsmtm/objc2
-- `objc2-av-foundation 0.3.2` — https://github.com/madsmtm/objc2
-- `objc2-core-foundation 0.3.2` — https://github.com/madsmtm/objc2
-- `objc2-core-graphics 0.3.2` — https://github.com/madsmtm/objc2
-- `objc2-core-media 0.3.2` — https://github.com/madsmtm/objc2
-- `objc2-core-services 0.3.2` — https://github.com/madsmtm/objc2
-- `objc2-core-text 0.3.2` — https://github.com/madsmtm/objc2
-- `objc2-core-video 0.3.2` — https://github.com/madsmtm/objc2
-- `objc2-io-surface 0.3.2` — https://github.com/madsmtm/objc2
-- `objc2-metal 0.3.2` — https://github.com/madsmtm/objc2
-- `objc2-quartz-core 0.3.2` — https://github.com/madsmtm/objc2
-- `owned_ttf_parser 0.25.1` — https://github.com/alexheretic/owned-ttf-parser
-- `pin-project-internal 1.2.0` — https://github.com/taiki-e/pin-project
-- `pin-project-lite 0.2.19` — https://github.com/taiki-e/pin-project-lite
-- `pin-project 1.2.0` — https://github.com/taiki-e/pin-project
-- `portable-atomic-util 0.2.8` — https://github.com/taiki-e/portable-atomic-util
-- `portable-atomic 1.15.0` — https://github.com/taiki-e/portable-atomic
-- `proc-macro2 1.0.107` — https://github.com/dtolnay/proc-macro2
-- `profiling 1.0.18` — https://github.com/aclysma/profiling
-- `quote 1.0.47` — https://github.com/dtolnay/quote
-- `r-efi 6.0.0` — https://github.com/r-efi/r-efi
-- `range-alloc 0.1.5` — https://github.com/gfx-rs/range-alloc
-- `raw-window-handle 0.6.2` — https://github.com/rust-windowing/raw-window-handle
-- `resvg 0.45.1` — https://github.com/linebender/resvg
-- `rustc-hash 2.1.3` — https://github.com/rust-lang/rustc-hash
-- `rustversion 1.0.23` — https://github.com/dtolnay/rustversion
-- `semver 1.0.28` — https://github.com/dtolnay/semver
-- `serde 1.0.229` — https://github.com/serde-rs/serde
-- `serde_core 1.0.229` — https://github.com/serde-rs/serde
-- `serde_derive 1.0.229` — https://github.com/serde-rs/serde
-- `serde_json 1.0.154` — https://github.com/serde-rs/json
-- `serde_repr 0.1.21` — https://github.com/dtolnay/serde-repr
-- `shlex 2.0.1` — https://github.com/comex/rust-shlex
-- `simdutf8 0.1.5` — https://github.com/rusticstuff/simdutf8
-- `spirv 0.4.0+sdk-1.4.341.0` — https://github.com/gfx-rs/rspirv
-- `syn 2.0.119` — https://github.com/dtolnay/syn
-- `syn 3.0.10` — https://github.com/dtolnay/syn
-- `thiserror-impl 1.0.69` — https://github.com/dtolnay/thiserror
-- `thiserror-impl 2.0.21` — https://github.com/dtolnay/thiserror
-- `thiserror 1.0.69` — https://github.com/dtolnay/thiserror
-- `thiserror 2.0.21` — https://github.com/dtolnay/thiserror
-- `unicode-ident 1.0.27` — https://github.com/dtolnay/unicode-ident
-- `usvg 0.45.1` — https://github.com/linebender/resvg
-- `wasmparser 0.245.1` — https://github.com/bytecodealliance/wasm-tools/tree/main/crates/wasmparser
-- `wgpu-core-deps-apple 30.0.2` — https://github.com/gfx-rs/wgpu
-- `wgpu-core-deps-emscripten 30.0.2` — https://github.com/gfx-rs/wgpu
-- `wgpu-core-deps-windows-linux-android 30.0.2` — https://github.com/gfx-rs/wgpu
-- `wgpu-core 30.0.2` — https://github.com/gfx-rs/wgpu
-- `wgpu-naga-bridge 30.0.2` — https://github.com/gfx-rs/wgpu
-- `wgpu-types 30.0.2` — https://github.com/gfx-rs/wgpu
-- `wgpu 30.0.2` — https://github.com/gfx-rs/wgpu
+- `accesskit_atspi_common 0.21.1` (https://github.com/AccessKit/accesskit)
+- `accesskit_macos 0.27.2` (https://github.com/AccessKit/accesskit)
+- `accesskit_unix 0.24.1` (https://github.com/AccessKit/accesskit)
+- `accesskit_windows 0.35.2` (https://github.com/AccessKit/accesskit)
+- `naga 30.0.1` (https://github.com/gfx-rs/wgpu)
+- `parley_engine 0.12.0` (https://github.com/linebender/parley)
+- `wgpu-hal 30.0.1` (https://github.com/gfx-rs/wgpu)
+- `ab_glyph 0.2.32` (https://github.com/alexheretic/ab-glyph)
+- `ab_glyph_rasterizer 0.1.10` (https://github.com/alexheretic/ab-glyph)
+- `accesskit 0.25.2` (https://github.com/AccessKit/accesskit)
+- `accesskit_android 0.9.1` (https://github.com/AccessKit/accesskit)
+- `accesskit_consumer 0.39.2` (https://github.com/AccessKit/accesskit)
+- `allocator-api2 0.2.22` (https://github.com/zakarumych/allocator-api2)
+- `android-activity 0.6.1` (https://github.com/rust-mobile/android-activity)
+- `android_system_properties 0.1.7` (https://github.com/nical/android_system_properties)
+- `arboard 3.7.0` (https://github.com/1Password/arboard)
+- `async-trait 0.1.92` (https://github.com/dtolnay/async-trait)
+- `blake3 1.8.9` (https://github.com/BLAKE3-team/BLAKE3)
+- `cesu8 1.1.0` (https://github.com/emk/cesu8-rs)
+- `constant_time_eq 0.6.2` (https://codeberg.org/cesarb/constant_time_eq)
+- `document-features 0.2.12` (https://github.com/slint-ui/document-features)
+- `fdeflate 0.3.7` (https://github.com/image-rs/fdeflate)
+- `gl_generator 0.14.0` (https://github.com/brendanzab/gl-rs/)
+- `half 2.7.1` (https://github.com/VoidStarKat/half-rs)
+- `image-webp 0.2.5` (https://github.com/image-rs/image-webp)
+- `image 0.25.10` (https://github.com/image-rs/image)
+- `itoa 1.0.19` (https://github.com/dtolnay/itoa)
+- `jni-macros 0.22.4` (https://github.com/jni-rs/jni-rs)
+- `jni-sys-macros 0.4.1` (https://github.com/jni-rs/jni-sys)
+- `jni 0.22.4` (https://github.com/jni-rs/jni-rs)
+- `khronos_api 3.1.0` (https://github.com/brendanzab/gl-rs/)
+- `libc 0.2.191` (https://github.com/rust-lang/libc)
+- `linebender_resource_handle 0.1.1` (https://github.com/linebender/raw_resource_handle)
+- `litrs 1.1.0` (https://github.com/LukasKalbertodt/litrs)
+- `miniz_oxide 0.8.9` (https://github.com/Frommi/miniz_oxide/tree/master/miniz_oxide)
+- `miniz_oxide 0.9.1` (https://github.com/Frommi/miniz_oxide/tree/master/miniz_oxide)
+- `naga-types 30.0.2` (https://github.com/gfx-rs/wgpu)
+- `ndk-context 0.1.1` (https://github.com/rust-windowing/android-ndk-rs)
+- `ndk-sys 0.6.0+11769913` (https://github.com/rust-mobile/ndk)
+- `ndk 0.9.0` (https://github.com/rust-mobile/ndk)
+- `num_enum 0.7.6` (https://github.com/illicitonion/num_enum)
+- `num_enum_derive 0.7.6` (https://github.com/illicitonion/num_enum)
+- `objc2-app-kit 0.3.2` (https://github.com/madsmtm/objc2)
+- `objc2-av-foundation 0.3.2` (https://github.com/madsmtm/objc2)
+- `objc2-core-foundation 0.3.2` (https://github.com/madsmtm/objc2)
+- `objc2-core-graphics 0.3.2` (https://github.com/madsmtm/objc2)
+- `objc2-core-media 0.3.2` (https://github.com/madsmtm/objc2)
+- `objc2-core-services 0.3.2` (https://github.com/madsmtm/objc2)
+- `objc2-core-text 0.3.2` (https://github.com/madsmtm/objc2)
+- `objc2-core-video 0.3.2` (https://github.com/madsmtm/objc2)
+- `objc2-io-surface 0.3.2` (https://github.com/madsmtm/objc2)
+- `objc2-metal 0.3.2` (https://github.com/madsmtm/objc2)
+- `objc2-quartz-core 0.3.2` (https://github.com/madsmtm/objc2)
+- `owned_ttf_parser 0.25.1` (https://github.com/alexheretic/owned-ttf-parser)
+- `pin-project-internal 1.2.0` (https://github.com/taiki-e/pin-project)
+- `pin-project-lite 0.2.19` (https://github.com/taiki-e/pin-project-lite)
+- `pin-project 1.2.0` (https://github.com/taiki-e/pin-project)
+- `portable-atomic-util 0.2.8` (https://github.com/taiki-e/portable-atomic-util)
+- `portable-atomic 1.15.0` (https://github.com/taiki-e/portable-atomic)
+- `proc-macro2 1.0.107` (https://github.com/dtolnay/proc-macro2)
+- `profiling 1.0.18` (https://github.com/aclysma/profiling)
+- `quote 1.0.47` (https://github.com/dtolnay/quote)
+- `r-efi 6.0.0` (https://github.com/r-efi/r-efi)
+- `range-alloc 0.1.5` (https://github.com/gfx-rs/range-alloc)
+- `raw-window-handle 0.6.2` (https://github.com/rust-windowing/raw-window-handle)
+- `resvg 0.45.1` (https://github.com/linebender/resvg)
+- `rustc-hash 2.1.3` (https://github.com/rust-lang/rustc-hash)
+- `rustversion 1.0.23` (https://github.com/dtolnay/rustversion)
+- `semver 1.0.28` (https://github.com/dtolnay/semver)
+- `serde 1.0.229` (https://github.com/serde-rs/serde)
+- `serde_core 1.0.229` (https://github.com/serde-rs/serde)
+- `serde_derive 1.0.229` (https://github.com/serde-rs/serde)
+- `serde_json 1.0.154` (https://github.com/serde-rs/json)
+- `serde_repr 0.1.21` (https://github.com/dtolnay/serde-repr)
+- `shlex 2.0.1` (https://github.com/comex/rust-shlex)
+- `simdutf8 0.1.5` (https://github.com/rusticstuff/simdutf8)
+- `spirv 0.4.0+sdk-1.4.341.0` (https://github.com/gfx-rs/rspirv)
+- `syn 2.0.119` (https://github.com/dtolnay/syn)
+- `syn 3.0.10` (https://github.com/dtolnay/syn)
+- `thiserror-impl 1.0.69` (https://github.com/dtolnay/thiserror)
+- `thiserror-impl 2.0.21` (https://github.com/dtolnay/thiserror)
+- `thiserror 1.0.69` (https://github.com/dtolnay/thiserror)
+- `thiserror 2.0.21` (https://github.com/dtolnay/thiserror)
+- `unicode-ident 1.0.27` (https://github.com/dtolnay/unicode-ident)
+- `usvg 0.45.1` (https://github.com/linebender/resvg)
+- `wasmparser 0.245.1` (https://github.com/bytecodealliance/wasm-tools/tree/main/crates/wasmparser)
+- `wgpu-core-deps-apple 30.0.2` (https://github.com/gfx-rs/wgpu)
+- `wgpu-core-deps-emscripten 30.0.2` (https://github.com/gfx-rs/wgpu)
+- `wgpu-core-deps-windows-linux-android 30.0.2` (https://github.com/gfx-rs/wgpu)
+- `wgpu-core 30.0.2` (https://github.com/gfx-rs/wgpu)
+- `wgpu-naga-bridge 30.0.2` (https://github.com/gfx-rs/wgpu)
+- `wgpu-types 30.0.2` (https://github.com/gfx-rs/wgpu)
+- `wgpu 30.0.2` (https://github.com/gfx-rs/wgpu)
 
 ```text
 Apache License
@@ -7340,7 +7340,7 @@ limitations under the License.
 
 Used by:
 
-- `arrayref 0.3.9` — https://github.com/droundy/arrayref
+- `arrayref 0.3.9` (https://github.com/droundy/arrayref)
 
 ```text
 Copyright (c) 2015 David Roundy <roundyd@physics.oregonstate.edu>
@@ -7376,7 +7376,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 Used by:
 
-- `encoding_rs 0.8.44` — https://github.com/hsivonen/encoding_rs
+- `encoding_rs 0.8.44` (https://github.com/hsivonen/encoding_rs)
 
 ```text
 // Copyright © WHATWG (Apple, Google, Mozilla, Microsoft).
@@ -7440,9 +7440,9 @@ pub(crate) static GB18030_2022_OVERRIDE_BYTES: [[u8; 2]; 18] = [
 
 Used by:
 
-- `rune-tiny-skia-path 0.11.4` — https://github.com/RazrFalcon/tiny-skia/tree/master/path
-- `tiny-skia-path 0.11.4` — https://github.com/RazrFalcon/tiny-skia/tree/master/path
-- `tiny-skia 0.11.4` — https://github.com/RazrFalcon/tiny-skia
+- `rune-tiny-skia-path 0.11.4` (https://github.com/RazrFalcon/tiny-skia/tree/master/path)
+- `tiny-skia-path 0.11.4` (https://github.com/RazrFalcon/tiny-skia/tree/master/path)
+- `tiny-skia 0.11.4` (https://github.com/RazrFalcon/tiny-skia)
 
 ```text
 Copyright (c) 2011 Google Inc. All rights reserved.
@@ -7482,7 +7482,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 Used by:
 
-- `encoding_rs 0.8.44` — https://github.com/hsivonen/encoding_rs
+- `encoding_rs 0.8.44` (https://github.com/hsivonen/encoding_rs)
 
 ```text
 Copyright © WHATWG (Apple, Google, Mozilla, Microsoft).
@@ -7518,8 +7518,8 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 Used by:
 
-- `error-code 3.4.0` — https://github.com/DoumanAsh/error-code
-- `xxhash-rust 0.8.21` — https://github.com/DoumanAsh/xxhash-rust
+- `error-code 3.4.0` (https://github.com/DoumanAsh/error-code)
+- `xxhash-rust 0.8.21` (https://github.com/DoumanAsh/xxhash-rust)
 
 ```text
 Boost Software License - Version 1.0 - August 17th, 2003
@@ -7552,7 +7552,7 @@ DEALINGS IN THE SOFTWARE.
 
 Used by:
 
-- `clipboard-win 5.4.3` — https://github.com/DoumanAsh/clipboard-win
+- `clipboard-win 5.4.3` (https://github.com/DoumanAsh/clipboard-win)
 
 ```text
 Boost Software License - Version 1.0 - August 17th, 2003
@@ -7569,7 +7569,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 Used by:
 
-- `notify 9.0.0` — https://github.com/notify-rs/notify.git
+- `notify 9.0.0` (https://github.com/notify-rs/notify.git)
 
 ```text
 Creative Commons CC0 1.0 Universal
@@ -7619,7 +7619,7 @@ For these and/or other purposes and motivations, and without any expectation of 
 
 Used by:
 
-- `inotify-sys 0.1.8` — https://github.com/hannobraun/inotify-sys
+- `inotify-sys 0.1.8` (https://github.com/hannobraun/inotify-sys)
 
 ```text
 Copyright (c) Hanno Braun and contributors
@@ -7641,7 +7641,7 @@ THIS SOFTWARE.
 
 Used by:
 
-- `inotify 0.11.5` — https://github.com/hannobraun/inotify-rs
+- `inotify 0.11.5` (https://github.com/hannobraun/inotify-rs)
 
 ```text
 Copyright (c) Hanno Braun and contributors
@@ -7664,7 +7664,7 @@ THIS SOFTWARE.
 
 Used by:
 
-- `libloading 0.8.9` — https://github.com/nagisa/rust_libloading/
+- `libloading 0.8.9` (https://github.com/nagisa/rust_libloading/)
 
 ```text
 Copyright © 2015, Simonas Kazlauskas
@@ -7686,7 +7686,7 @@ THIS SOFTWARE.
 
 Used by:
 
-- `uds_windows 1.2.1` — https://github.com/haraldh/rust_uds_windows
+- `uds_windows 1.2.1` (https://github.com/haraldh/rust_uds_windows)
 
 ```text
     MIT License
@@ -7717,7 +7717,7 @@ Used by:
 
 Used by:
 
-- `cfg_aliases 0.2.2` — https://github.com/katharostech/cfg_aliases
+- `cfg_aliases 0.2.2` (https://github.com/katharostech/cfg_aliases)
 
 ```text
 # 3rd Party Notices
@@ -7753,7 +7753,7 @@ The `cfg_aliases!` macro uses a lot of the code from [`tectonic_cfg_support::tar
 
 Used by:
 
-- `mio 1.2.5` — https://github.com/tokio-rs/mio
+- `mio 1.2.5` (https://github.com/tokio-rs/mio)
 
 ```text
 Copyright (c) 2014 Carl Lerche and other MIO contributors
@@ -7782,7 +7782,7 @@ THE SOFTWARE.
 
 Used by:
 
-- `nom 8.0.0` — https://github.com/rust-bakery/nom
+- `nom 8.0.0` (https://github.com/rust-bakery/nom)
 
 ```text
 Copyright (c) 2014-2019 Geoffroy Couprie
@@ -7812,7 +7812,7 @@ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 Used by:
 
-- `float-cmp 0.9.0` — https://github.com/mikedilger/float-cmp
+- `float-cmp 0.9.0` (https://github.com/mikedilger/float-cmp)
 
 ```text
 Copyright (c) 2014-2020 Optimal Computing (NZ) Ltd
@@ -7841,14 +7841,14 @@ IN THE SOFTWARE.
 
 Used by:
 
-- `wayland-backend 0.3.17` — https://github.com/smithay/wayland-rs
-- `wayland-client 0.31.15` — https://github.com/smithay/wayland-rs
-- `wayland-cursor 0.31.14` — https://github.com/smithay/wayland-rs
-- `wayland-protocols-plasma 0.3.12` — https://github.com/smithay/wayland-rs
-- `wayland-protocols-wlr 0.3.12` — https://github.com/smithay/wayland-rs
-- `wayland-protocols 0.32.13` — https://github.com/smithay/wayland-rs
-- `wayland-scanner 0.31.11` — https://github.com/smithay/wayland-rs
-- `wayland-sys 0.31.11` — https://github.com/smithay/wayland-rs
+- `wayland-backend 0.3.17` (https://github.com/smithay/wayland-rs)
+- `wayland-client 0.31.15` (https://github.com/smithay/wayland-rs)
+- `wayland-cursor 0.31.14` (https://github.com/smithay/wayland-rs)
+- `wayland-protocols-plasma 0.3.12` (https://github.com/smithay/wayland-rs)
+- `wayland-protocols-wlr 0.3.12` (https://github.com/smithay/wayland-rs)
+- `wayland-protocols 0.32.13` (https://github.com/smithay/wayland-rs)
+- `wayland-scanner 0.31.11` (https://github.com/smithay/wayland-rs)
+- `wayland-sys 0.31.11` (https://github.com/smithay/wayland-rs)
 
 ```text
 Copyright (c) 2015 Elinor Berger
@@ -7877,7 +7877,7 @@ THE SOFTWARE.
 
 Used by:
 
-- `ordered-float 5.5.1` — https://github.com/reem/rust-ordered-float
+- `ordered-float 5.5.1` (https://github.com/reem/rust-ordered-float)
 
 ```text
 Copyright (c) 2015 Jonathan Reem
@@ -7912,7 +7912,7 @@ DEALINGS IN THE SOFTWARE.
 
 Used by:
 
-- `dlib 0.5.3` — https://github.com/elinorbgr/dlib
+- `dlib 0.5.3` (https://github.com/elinorbgr/dlib)
 
 ```text
 Copyright (c) 2015 Victor Berger
@@ -7940,7 +7940,7 @@ THE SOFTWARE.
 
 Used by:
 
-- `xkbcommon 0.9.0` — https://github.com/rust-x-bindings/xkbcommon-rs
+- `xkbcommon 0.9.0` (https://github.com/rust-x-bindings/xkbcommon-rs)
 
 ```text
 Copyright (c) 2016 Remi Thebault <remi.thebault@gmail.com>
@@ -7975,8 +7975,8 @@ DEALINGS IN THE SOFTWARE.
 
 Used by:
 
-- `kqueue-sys 1.1.2` — https://gitlab.com/rust-kqueue/rust-kqueue-sys
-- `kqueue 1.2.1` — https://gitlab.com/rust-kqueue/rust-kqueue
+- `kqueue-sys 1.1.2` (https://gitlab.com/rust-kqueue/rust-kqueue-sys)
+- `kqueue 1.2.1` (https://gitlab.com/rust-kqueue/rust-kqueue)
 
 ```text
 Copyright (c) 2016 William Orr <will@worrbase.com>
@@ -8005,7 +8005,7 @@ SOFTWARE.
 
 Used by:
 
-- `memoffset 0.9.1` — https://github.com/Gilnaa/memoffset
+- `memoffset 0.9.1` (https://github.com/Gilnaa/memoffset)
 
 ```text
 Copyright (c) 2017 Gilad Naaman
@@ -8033,9 +8033,9 @@ SOFTWARE.
 
 Used by:
 
-- `redox_syscall 0.4.1` — https://gitlab.redox-os.org/redox-os/syscall
-- `redox_syscall 0.5.18` — https://gitlab.redox-os.org/redox-os/syscall
-- `redox_syscall 0.9.5` — https://gitlab.redox-os.org/redox-os/kernel
+- `redox_syscall 0.4.1` (https://gitlab.redox-os.org/redox-os/syscall)
+- `redox_syscall 0.5.18` (https://gitlab.redox-os.org/redox-os/syscall)
+- `redox_syscall 0.9.5` (https://gitlab.redox-os.org/redox-os/kernel)
 
 ```text
 Copyright (c) 2017 Redox OS Developers
@@ -8067,7 +8067,7 @@ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 Used by:
 
-- `bytes 1.12.2` — https://github.com/tokio-rs/bytes
+- `bytes 1.12.2` (https://github.com/tokio-rs/bytes)
 
 ```text
 Copyright (c) 2018 Carl Lerche
@@ -8102,7 +8102,7 @@ DEALINGS IN THE SOFTWARE.
 
 Used by:
 
-- `smithay-client-toolkit 0.19.2` — https://github.com/smithay/client-toolkit
+- `smithay-client-toolkit 0.19.2` (https://github.com/smithay/client-toolkit)
 
 ```text
 Copyright (c) 2018 Victor Berger
@@ -8130,7 +8130,7 @@ THE SOFTWARE.
 
 Used by:
 
-- `calloop 0.13.0` — https://github.com/Smithay/calloop
+- `calloop 0.13.0` (https://github.com/Smithay/calloop)
 
 ```text
 Copyright (c) 2018 Victor Berger
@@ -8159,7 +8159,7 @@ THE SOFTWARE.
 
 Used by:
 
-- `slab 0.4.12` — https://github.com/tokio-rs/slab
+- `slab 0.4.12` (https://github.com/tokio-rs/slab)
 
 ```text
 Copyright (c) 2019 Carl Lerche
@@ -8194,9 +8194,9 @@ DEALINGS IN THE SOFTWARE.
 
 Used by:
 
-- `tracing-attributes 0.1.31` — https://github.com/tokio-rs/tracing
-- `tracing-core 0.1.36` — https://github.com/tokio-rs/tracing
-- `tracing 0.1.44` — https://github.com/tokio-rs/tracing
+- `tracing-attributes 0.1.31` (https://github.com/tokio-rs/tracing)
+- `tracing-core 0.1.36` (https://github.com/tokio-rs/tracing)
+- `tracing 0.1.44` (https://github.com/tokio-rs/tracing)
 
 ```text
 Copyright (c) 2019 Tokio Contributors
@@ -8231,7 +8231,7 @@ DEALINGS IN THE SOFTWARE.
 
 Used by:
 
-- `pico-args 0.5.0` — https://github.com/RazrFalcon/pico-args
+- `pico-args 0.5.0` (https://github.com/RazrFalcon/pico-args)
 
 ```text
 Copyright (c) 2019 Yevhenii Reizner
@@ -8261,7 +8261,7 @@ THE SOFTWARE.
 
 Used by:
 
-- `strict-num 0.1.1` — https://github.com/RazrFalcon/strict-num
+- `strict-num 0.1.1` (https://github.com/RazrFalcon/strict-num)
 
 ```text
 Copyright (c) 2022 Yevhenii Reizner
@@ -8290,7 +8290,7 @@ THE SOFTWARE.
 
 Used by:
 
-- `calloop-wayland-source 0.3.0` — https://github.com/smithay/calloop-wayland-source
+- `calloop-wayland-source 0.3.0` (https://github.com/smithay/calloop-wayland-source)
 
 ```text
 Copyright (c) 2023 Kirill Chibisov
@@ -8318,7 +8318,7 @@ THE SOFTWARE.
 
 Used by:
 
-- `wayland-csd-frame 0.3.0` — https://github.com/rust-windowing/wayland-csd-frame
+- `wayland-csd-frame 0.3.0` (https://github.com/rust-windowing/wayland-csd-frame)
 
 ```text
 Copyright (c) 2023 Kirill Chibisov
@@ -8347,12 +8347,12 @@ SOFTWARE.
 
 Used by:
 
-- `zbus 5.19.0` — https://github.com/z-galaxy/zbus/
-- `zbus_macros 5.19.0` — https://github.com/z-galaxy/zbus/
-- `zbus_names 4.3.5` — https://github.com/z-galaxy/zbus/
-- `zbus_xml 5.2.1` — https://github.com/z-galaxy/zbus/
-- `zvariant 5.15.1` — https://github.com/z-galaxy/zbus/
-- `zvariant_derive 5.15.1` — https://github.com/z-galaxy/zbus/
+- `zbus 5.19.0` (https://github.com/z-galaxy/zbus/)
+- `zbus_macros 5.19.0` (https://github.com/z-galaxy/zbus/)
+- `zbus_names 4.3.5` (https://github.com/z-galaxy/zbus/)
+- `zbus_xml 5.2.1` (https://github.com/z-galaxy/zbus/)
+- `zvariant 5.15.1` (https://github.com/z-galaxy/zbus/)
+- `zvariant_derive 5.15.1` (https://github.com/z-galaxy/zbus/)
 
 ```text
 Copyright (c) 2024 Zeeshan Ali Khan & zbus contributors
@@ -8387,7 +8387,7 @@ DEALINGS IN THE SOFTWARE.
 
 Used by:
 
-- `zcheapstr 1.4.0` — https://github.com/z-galaxy/zcheapstr/
+- `zcheapstr 1.4.0` (https://github.com/z-galaxy/zcheapstr/)
 
 ```text
 Copyright (c) 2026 Zeeshan Ali Khan & zcheapstr contributors
@@ -8422,7 +8422,7 @@ DEALINGS IN THE SOFTWARE.
 
 Used by:
 
-- `synstructure 0.14.0` — https://github.com/mystor/synstructure
+- `synstructure 0.14.0` (https://github.com/mystor/synstructure)
 
 ```text
 Copyright 2016 Nika Layzell
@@ -8439,7 +8439,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 Used by:
 
-- `parley_emoji 0.12.0` — https://github.com/linebender/parley
+- `parley_emoji 0.12.0` (https://github.com/linebender/parley)
 
 ```text
 Copyright 2020 the Parley Authors
@@ -8476,42 +8476,7 @@ DEALINGS IN THE SOFTWARE.
 
 Used by:
 
-- `rune-notes 0.1.0`
-
-```text
-Copyright 2025 the Parley Authors
-
-Permission is hereby granted, free of charge, to any
-person obtaining a copy of this software and associated
-documentation files (the "Software"), to deal in the
-Software without restriction, including without
-limitation the rights to use, copy, modify, merge,
-publish, distribute, sublicense, and/or sell copies of
-the Software, and to permit persons to whom the Software
-is furnished to do so, subject to the following
-conditions:
-
-The above copyright notice and this permission notice
-shall be included in all copies or substantial portions
-of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
-ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
-TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
-PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
-SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
-OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
-IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
-DEALINGS IN THE SOFTWARE.
-
-```
-
-## MIT License
-
-Used by:
-
-- `wayland-protocols 0.32.13` — https://github.com/smithay/wayland-rs
+- `wayland-protocols 0.32.13` (https://github.com/smithay/wayland-rs)
 
 ```text
 Copyright © 2008-2013 Kristian Høgsberg
@@ -8554,7 +8519,7 @@ The above is the version of the MIT "Expat" License used by X.org:
 
 Used by:
 
-- `fax 0.2.7` — https://github.com/pdf-rs/fax
+- `fax 0.2.7` (https://github.com/pdf-rs/fax)
 
 ```text
 Copyright © 2021 The pdf-rs contributers.
@@ -8571,7 +8536,7 @@ THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR I
 
 Used by:
 
-- `tree_magic_mini 3.2.2` — https://github.com/mbrubeck/tree_magic/
+- `tree_magic_mini 3.2.2` (https://github.com/mbrubeck/tree_magic/)
 
 ```text
 MIT License
@@ -8602,7 +8567,7 @@ SOFTWARE.
 
 Used by:
 
-- `tiff 0.11.3` — https://github.com/image-rs/image-tiff
+- `tiff 0.11.3` (https://github.com/image-rs/image-tiff)
 
 ```text
 MIT License
@@ -8633,7 +8598,7 @@ SOFTWARE.
 
 Used by:
 
-- `rgb 0.8.53` — https://github.com/kornelski/rust-rgb
+- `rgb 0.8.53` (https://github.com/kornelski/rust-rgb)
 
 ```text
 MIT License
@@ -8664,7 +8629,7 @@ SOFTWARE.
 
 Used by:
 
-- `cfg_aliases 0.2.2` — https://github.com/katharostech/cfg_aliases
+- `cfg_aliases 0.2.2` (https://github.com/katharostech/cfg_aliases)
 
 ```text
 MIT License
@@ -8683,7 +8648,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 Used by:
 
-- `android-properties 0.2.2` — https://github.com/miklelappo/android-properties
+- `android-properties 0.2.2` (https://github.com/miklelappo/android-properties)
 
 ```text
 MIT License
@@ -8714,7 +8679,7 @@ SOFTWARE.
 
 Used by:
 
-- `xcursor 0.3.12` — https://github.com/esposm03/xcursor-rs
+- `xcursor 0.3.12` (https://github.com/esposm03/xcursor-rs)
 
 ```text
 MIT License
@@ -8745,8 +8710,7 @@ SOFTWARE.
 
 Used by:
 
-- `sctk-adwaita 0.10.1` — https://github.com/PolyMeilex/sctk-adwaita
-- `rune-notes 0.1.0`
+- `sctk-adwaita 0.10.1` (https://github.com/PolyMeilex/sctk-adwaita)
 
 ```text
 MIT License
@@ -8777,7 +8741,7 @@ SOFTWARE.
 
 Used by:
 
-- `libredox 0.1.25` — https://gitlab.redox-os.org/redox-os/libredox.git
+- `libredox 0.1.25` (https://gitlab.redox-os.org/redox-os/libredox.git)
 
 ```text
 MIT License
@@ -8808,40 +8772,7 @@ SOFTWARE.
 
 Used by:
 
-- `rune-notes 0.1.0`
-- `rune-notes 0.1.0`
-
-```text
-MIT License
-
-Copyright (c) 2025 The gfx-rs developers
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-
-```
-
-## MIT License
-
-Used by:
-
-- `rune-notes 0.1.0`
-- `rune-notes 0.1.0`
+- `cairn 0.1.0`
 
 ```text
 MIT License
@@ -8872,12 +8803,12 @@ SOFTWARE.
 
 Used by:
 
-- `rune-notes 0.1.0`
+- `cairn 0.1.0`
 
 ```text
 MIT License
 
-Copyright (c) 2026 Rune Notes contributors
+Copyright (c) 2026 Cairn contributors
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -8918,20 +8849,20 @@ Used by:
 - `rune-taffy 0.0.1`
 - `rune-text 0.0.1`
 - `rune-theme-opencode 0.0.1`
-- `block2 0.5.1` — https://github.com/madsmtm/objc2
-- `block2 0.6.2` — https://github.com/madsmtm/objc2
-- `dispatch 0.2.0` — http://github.com/SSheldon/rust-dispatch
-- `dpi 0.1.2` — https://github.com/rust-windowing/winit
-- `libm 0.2.16` — https://github.com/rust-lang/compiler-builtins
-- `objc-sys 0.3.5` — https://github.com/madsmtm/objc2
-- `objc2-app-kit 0.2.2` — https://github.com/madsmtm/objc2
-- `objc2-encode 4.1.0` — https://github.com/madsmtm/objc2
-- `objc2-foundation 0.2.2` — https://github.com/madsmtm/objc2
-- `objc2-foundation 0.3.2` — https://github.com/madsmtm/objc2
-- `objc2-ui-kit 0.2.2` — https://github.com/madsmtm/objc2
-- `objc2 0.5.3` — https://github.com/madsmtm/objc2
-- `objc2 0.6.5` — https://github.com/madsmtm/objc2
-- `taffy 0.15.1` — https://github.com/DioxusLabs/taffy
+- `block2 0.5.1` (https://github.com/madsmtm/objc2)
+- `block2 0.6.2` (https://github.com/madsmtm/objc2)
+- `dispatch 0.2.0` (http://github.com/SSheldon/rust-dispatch)
+- `dpi 0.1.2` (https://github.com/rust-windowing/winit)
+- `libm 0.2.16` (https://github.com/rust-lang/compiler-builtins)
+- `objc-sys 0.3.5` (https://github.com/madsmtm/objc2)
+- `objc2-app-kit 0.2.2` (https://github.com/madsmtm/objc2)
+- `objc2-encode 4.1.0` (https://github.com/madsmtm/objc2)
+- `objc2-foundation 0.2.2` (https://github.com/madsmtm/objc2)
+- `objc2-foundation 0.3.2` (https://github.com/madsmtm/objc2)
+- `objc2-ui-kit 0.2.2` (https://github.com/madsmtm/objc2)
+- `objc2 0.5.3` (https://github.com/madsmtm/objc2)
+- `objc2 0.6.5` (https://github.com/madsmtm/objc2)
+- `taffy 0.15.1` (https://github.com/DioxusLabs/taffy)
 
 ```text
 MIT License
@@ -8959,7 +8890,7 @@ USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 Used by:
 
-- `tokio 1.54.1` — https://github.com/tokio-rs/tokio
+- `tokio 1.54.1` (https://github.com/tokio-rs/tokio)
 
 ```text
 MIT License
@@ -8990,7 +8921,7 @@ SOFTWARE.
 
 Used by:
 
-- `simd-adler32 0.3.10` — https://github.com/mcountryman/simd-adler32
+- `simd-adler32 0.3.10` (https://github.com/mcountryman/simd-adler32)
 
 ```text
 MIT License
@@ -9021,7 +8952,7 @@ SOFTWARE.
 
 Used by:
 
-- `imagesize 0.13.0` — https://github.com/Roughsketch/imagesize
+- `imagesize 0.13.0` (https://github.com/Roughsketch/imagesize)
 
 ```text
 MIT License
@@ -9052,7 +8983,7 @@ SOFTWARE.
 
 Used by:
 
-- `wayland-protocols-plasma 0.3.12` — https://github.com/smithay/wayland-rs
+- `wayland-protocols-plasma 0.3.12` (https://github.com/smithay/wayland-rs)
 
 ```text
 MIT License Copyright (c) <year> <copyright holders>
@@ -9081,12 +9012,12 @@ OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 Used by:
 
-- `endi 1.1.1` — https://github.com/zeenix/endi
-- `x11-dl 2.21.0` — https://github.com/AltF02/x11-rs.git
-- `zbus-lockstep-macros 0.5.2` — https://github.com/luukvanderduim/zbus-lockstep
-- `zbus-lockstep 0.5.2` — https://github.com/luukvanderduim/zbus-lockstep
-- `zmij 1.0.23` — https://github.com/dtolnay/zmij
-- `zvariant_utils 4.2.0` — https://github.com/z-galaxy/zbus/
+- `endi 1.1.1` (https://github.com/zeenix/endi)
+- `x11-dl 2.21.0` (https://github.com/AltF02/x11-rs.git)
+- `zbus-lockstep-macros 0.5.2` (https://github.com/luukvanderduim/zbus-lockstep)
+- `zbus-lockstep 0.5.2` (https://github.com/luukvanderduim/zbus-lockstep)
+- `zmij 1.0.23` (https://github.com/dtolnay/zmij)
+- `zvariant_utils 4.2.0` (https://github.com/z-galaxy/zbus/)
 
 ```text
 Permission is hereby granted, free of charge, to any
@@ -9119,7 +9050,7 @@ DEALINGS IN THE SOFTWARE.
 
 Used by:
 
-- `winnow 1.0.5` — https://github.com/winnow-rs/winnow
+- `winnow 1.0.5` (https://github.com/winnow-rs/winnow)
 
 ```text
 Permission is hereby granted, free of charge, to any person obtaining
@@ -9147,7 +9078,7 @@ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 Used by:
 
-- `pulldown-cmark 0.13.6` — https://github.com/raphlinus/pulldown-cmark
+- `pulldown-cmark 0.13.6` (https://github.com/raphlinus/pulldown-cmark)
 
 ```text
 The MIT License
@@ -9178,7 +9109,7 @@ THE SOFTWARE.
 
 Used by:
 
-- `tracing-core 0.1.36` — https://github.com/tokio-rs/tracing
+- `tracing-core 0.1.36` (https://github.com/tokio-rs/tracing)
 
 ```text
 The MIT License (MIT)
@@ -9209,7 +9140,7 @@ SOFTWARE.
 
 Used by:
 
-- `xml-rs 0.8.29` — https://github.com/kornelski/xml-rs
+- `xml-rs 0.8.29` (https://github.com/kornelski/xml-rs)
 
 ```text
 The MIT License (MIT)
@@ -9240,10 +9171,10 @@ SOFTWARE.
 
 Used by:
 
-- `phf 0.14.0` — https://github.com/rust-phf/rust-phf
-- `phf_generator 0.14.0` — https://github.com/rust-phf/rust-phf
-- `phf_macros 0.14.0` — https://github.com/rust-phf/rust-phf
-- `phf_shared 0.14.0` — https://github.com/rust-phf/rust-phf
+- `phf 0.14.0` (https://github.com/rust-phf/rust-phf)
+- `phf_generator 0.14.0` (https://github.com/rust-phf/rust-phf)
+- `phf_macros 0.14.0` (https://github.com/rust-phf/rust-phf)
+- `phf_shared 0.14.0` (https://github.com/rust-phf/rust-phf)
 
 ```text
 The MIT License (MIT)
@@ -9273,9 +9204,9 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 Used by:
 
-- `byteorder-lite 0.1.0` — https://github.com/image-rs/byteorder-lite
-- `memchr 2.8.3` — https://github.com/BurntSushi/memchr
-- `walkdir 2.5.1` — https://github.com/BurntSushi/walkdir
+- `byteorder-lite 0.1.0` (https://github.com/image-rs/byteorder-lite)
+- `memchr 2.8.3` (https://github.com/BurntSushi/memchr)
+- `walkdir 2.5.1` (https://github.com/BurntSushi/walkdir)
 
 ```text
 The MIT License (MIT)
@@ -9306,7 +9237,7 @@ THE SOFTWARE.
 
 Used by:
 
-- `combine 4.6.9` — https://github.com/Marwes/combine
+- `combine 4.6.9` (https://github.com/Marwes/combine)
 
 ```text
 The MIT License (MIT)
@@ -9338,7 +9269,7 @@ THE SOFTWARE.
 
 Used by:
 
-- `orbclient 0.3.55` — https://gitlab.redox-os.org/redox-os/orbclient
+- `orbclient 0.3.55` (https://gitlab.redox-os.org/redox-os/orbclient)
 
 ```text
 The MIT License (MIT)
@@ -9369,7 +9300,7 @@ SOFTWARE.
 
 Used by:
 
-- `color_quant 1.1.0` — https://github.com/image-rs/color_quant.git
+- `color_quant 1.1.0` (https://github.com/image-rs/color_quant.git)
 
 ```text
 The MIT License (MIT)
@@ -9400,8 +9331,8 @@ SOFTWARE.
 
 Used by:
 
-- `same-file 1.0.6` — https://github.com/BurntSushi/same-file
-- `winapi-util 0.1.11` — https://github.com/BurntSushi/winapi-util
+- `same-file 1.0.6` (https://github.com/BurntSushi/same-file)
+- `winapi-util 0.1.11` (https://github.com/BurntSushi/winapi-util)
 
 ```text
 The MIT License (MIT)
@@ -9432,7 +9363,7 @@ THE SOFTWARE.
 
 Used by:
 
-- `xmlwriter 0.1.0` — https://github.com/RazrFalcon/xmlwriter
+- `xmlwriter 0.1.0` (https://github.com/RazrFalcon/xmlwriter)
 
 ```text
 The MIT License (MIT)
@@ -9463,7 +9394,7 @@ SOFTWARE.
 
 Used by:
 
-- `xkbcommon-dl 0.4.2` — https://github.com/rust-windowing/xkbcommon-dl
+- `xkbcommon-dl 0.4.2` (https://github.com/rust-windowing/xkbcommon-dl)
 
 ```text
 The MIT License (MIT)
@@ -9494,7 +9425,7 @@ SOFTWARE.
 
 Used by:
 
-- `harfrust 0.12.0` — https://github.com/harfbuzz/harfrust
+- `harfrust 0.12.0` (https://github.com/harfbuzz/harfrust)
 
 ```text
 The MIT License (MIT)
@@ -9526,7 +9457,7 @@ SOFTWARE.
 
 Used by:
 
-- `crunchy 0.2.4` — https://github.com/eira-fransham/crunchy
+- `crunchy 0.2.4` (https://github.com/eira-fransham/crunchy)
 
 ```text
 The MIT License (MIT)
@@ -9557,7 +9488,7 @@ SOFTWARE.
 
 Used by:
 
-- `yeslogic-fontconfig-sys 6.0.2` — https://github.com/yeslogic/fontconfig-rs
+- `yeslogic-fontconfig-sys 6.0.2` (https://github.com/yeslogic/fontconfig-rs)
 
 ```text
 The MIT License (MIT)
@@ -9592,7 +9523,7 @@ SOFTWARE.
 
 Used by:
 
-- `os_pipe 1.2.4` — https://github.com/oconnor663/os_pipe.rs
+- `os_pipe 1.2.4` (https://github.com/oconnor663/os_pipe.rs)
 
 ```text
 The MIT License (MIT)
@@ -9621,7 +9552,7 @@ THE SOFTWARE.
 
 Used by:
 
-- `quick-xml 0.41.0` — https://github.com/tafia/quick-xml
+- `quick-xml 0.41.0` (https://github.com/tafia/quick-xml)
 
 ```text
 The MIT License (MIT)
@@ -9654,8 +9585,8 @@ THE SOFTWARE.
 
 Used by:
 
-- `spellbook 0.4.2` — https://github.com/helix-editor/spellbook
-- `spellbook 0.4.2` — https://github.com/helix-editor/spellbook
+- `spellbook 0.4.2` (https://github.com/helix-editor/spellbook)
+- `spellbook 0.4.2` (https://github.com/helix-editor/spellbook)
 
 ```text
 Mozilla Public License Version 2.0
@@ -10038,14 +9969,14 @@ Exhibit B - "Incompatible With Secondary Licenses" Notice
 
 Used by:
 
-- `opuscule 0.2.2` — https://github.com/bryal/opuscule
-- `symphonia-codec-vorbis 0.5.5` — https://github.com/pdeljanov/Symphonia
-- `symphonia-core 0.5.5` — https://github.com/pdeljanov/Symphonia
-- `symphonia-format-mkv 0.5.5` — https://github.com/pdeljanov/Symphonia
-- `symphonia-format-ogg 0.5.5` — https://github.com/pdeljanov/Symphonia
-- `symphonia-metadata 0.5.5` — https://github.com/pdeljanov/Symphonia
-- `symphonia-utils-xiph 0.5.5` — https://github.com/pdeljanov/Symphonia
-- `symphonia 0.5.5` — https://github.com/pdeljanov/Symphonia
+- `opuscule 0.2.2` (https://github.com/bryal/opuscule)
+- `symphonia-codec-vorbis 0.5.5` (https://github.com/pdeljanov/Symphonia)
+- `symphonia-core 0.5.5` (https://github.com/pdeljanov/Symphonia)
+- `symphonia-format-mkv 0.5.5` (https://github.com/pdeljanov/Symphonia)
+- `symphonia-format-ogg 0.5.5` (https://github.com/pdeljanov/Symphonia)
+- `symphonia-metadata 0.5.5` (https://github.com/pdeljanov/Symphonia)
+- `symphonia-utils-xiph 0.5.5` (https://github.com/pdeljanov/Symphonia)
+- `symphonia 0.5.5` (https://github.com/pdeljanov/Symphonia)
 
 ```text
 Mozilla Public License Version 2.0
@@ -10428,7 +10359,7 @@ Exhibit B - "Incompatible With Secondary Licenses" Notice
 
 Used by:
 
-- `unicode-ident 1.0.27` — https://github.com/dtolnay/unicode-ident
+- `unicode-ident 1.0.27` (https://github.com/dtolnay/unicode-ident)
 
 ```text
 UNICODE LICENSE V3
@@ -10477,28 +10408,28 @@ authorization of the copyright holder.
 
 Used by:
 
-- `icu_collections 2.4.0` — https://github.com/unicode-org/icu4x
-- `icu_locale_core 2.4.0` — https://github.com/unicode-org/icu4x
-- `icu_locale_fallback 2.4.0` — https://github.com/unicode-org/icu4x
-- `icu_locale_fallback_data 2.4.0` — https://github.com/unicode-org/icu4x
-- `icu_normalizer 2.4.0` — https://github.com/unicode-org/icu4x
-- `icu_normalizer_data 2.4.0` — https://github.com/unicode-org/icu4x
-- `icu_properties 2.4.0` — https://github.com/unicode-org/icu4x
-- `icu_properties_data 2.4.0` — https://github.com/unicode-org/icu4x
-- `icu_provider 2.4.0` — https://github.com/unicode-org/icu4x
-- `icu_segmenter 2.4.0` — https://github.com/unicode-org/icu4x
-- `icu_segmenter_data 2.4.0` — https://github.com/unicode-org/icu4x
-- `litemap 0.8.3` — https://github.com/unicode-org/icu4x
-- `potential_utf 0.1.6` — https://github.com/unicode-org/icu4x
-- `tinystr 0.8.5` — https://github.com/unicode-org/icu4x
-- `writeable 0.6.4` — https://github.com/unicode-org/icu4x
-- `yoke-derive 0.8.4` — https://github.com/unicode-org/icu4x
-- `yoke 0.8.4` — https://github.com/unicode-org/icu4x
-- `zerofrom-derive 0.1.8` — https://github.com/unicode-org/icu4x
-- `zerofrom 0.1.8` — https://github.com/unicode-org/icu4x
-- `zerotrie 0.2.5` — https://github.com/unicode-org/icu4x
-- `zerovec-derive 0.11.7` — https://github.com/unicode-org/icu4x
-- `zerovec 0.11.9` — https://github.com/unicode-org/icu4x
+- `icu_collections 2.4.0` (https://github.com/unicode-org/icu4x)
+- `icu_locale_core 2.4.0` (https://github.com/unicode-org/icu4x)
+- `icu_locale_fallback 2.4.0` (https://github.com/unicode-org/icu4x)
+- `icu_locale_fallback_data 2.4.0` (https://github.com/unicode-org/icu4x)
+- `icu_normalizer 2.4.0` (https://github.com/unicode-org/icu4x)
+- `icu_normalizer_data 2.4.0` (https://github.com/unicode-org/icu4x)
+- `icu_properties 2.4.0` (https://github.com/unicode-org/icu4x)
+- `icu_properties_data 2.4.0` (https://github.com/unicode-org/icu4x)
+- `icu_provider 2.4.0` (https://github.com/unicode-org/icu4x)
+- `icu_segmenter 2.4.0` (https://github.com/unicode-org/icu4x)
+- `icu_segmenter_data 2.4.0` (https://github.com/unicode-org/icu4x)
+- `litemap 0.8.3` (https://github.com/unicode-org/icu4x)
+- `potential_utf 0.1.6` (https://github.com/unicode-org/icu4x)
+- `tinystr 0.8.5` (https://github.com/unicode-org/icu4x)
+- `writeable 0.6.4` (https://github.com/unicode-org/icu4x)
+- `yoke-derive 0.8.4` (https://github.com/unicode-org/icu4x)
+- `yoke 0.8.4` (https://github.com/unicode-org/icu4x)
+- `zerofrom-derive 0.1.8` (https://github.com/unicode-org/icu4x)
+- `zerofrom 0.1.8` (https://github.com/unicode-org/icu4x)
+- `zerotrie 0.2.5` (https://github.com/unicode-org/icu4x)
+- `zerovec-derive 0.11.7` (https://github.com/unicode-org/icu4x)
+- `zerovec 0.11.9` (https://github.com/unicode-org/icu4x)
 
 ```text
 UNICODE LICENSE V3
@@ -10554,7 +10485,7 @@ ICU 1.8.1 to ICU 57.1 © 1995-2016 International Business Machines Corporation a
 
 Used by:
 
-- `slotmap 1.1.1` — https://github.com/orlp/slotmap
+- `slotmap 1.1.1` (https://github.com/orlp/slotmap)
 
 ```text
 Copyright (c) 2021 Orson Peters <orsonpeters@gmail.com>
@@ -10583,8 +10514,8 @@ the following restrictions:
 
 Used by:
 
-- `foldhash 0.1.5` — https://github.com/orlp/foldhash
-- `foldhash 0.2.0` — https://github.com/orlp/foldhash
+- `foldhash 0.1.5` (https://github.com/orlp/foldhash)
+- `foldhash 0.2.0` (https://github.com/orlp/foldhash)
 
 ```text
 Copyright (c) 2024 Orson Peters

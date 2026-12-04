@@ -1,4 +1,4 @@
-//! Rune Notes: a local-first Markdown workspace with a spatial canvas.
+//! Cairn: a local-first Markdown workspace with a spatial canvas.
 
 #![forbid(unsafe_code)]
 
@@ -14,7 +14,7 @@ mod workspace;
 
 use rune::{App, AppSpec, Chrome, ColorScheme};
 
-const APP_ID: &str = "com.rune.notes";
+const APP_ID: &str = "com.cairn.notes";
 pub const RUNE_REV: &str = "579565039d2920c60641f24608928ddd0286ee68";
 
 fn print_version_if_requested() -> bool {
@@ -22,7 +22,7 @@ fn print_version_if_requested() -> bool {
         return false;
     }
     println!(
-        "Rune Notes {}\nRune UI {}\nMIT License",
+        "Cairn {}\nRune UI {}\nMIT License",
         env!("CARGO_PKG_VERSION"),
         &RUNE_REV[..12]
     );
@@ -49,7 +49,7 @@ fn install_crash_log() {
             .map(|d| d.as_secs())
             .unwrap_or(0);
         let record = format!(
-            "=== Rune Notes {} ===\nunix={unix}\npanic at {location}: {payload}\n\n{}\n",
+            "=== Cairn {} ===\nunix={unix}\npanic at {location}: {payload}\n\n{}\n",
             env!("CARGO_PKG_VERSION"),
             std::backtrace::Backtrace::force_capture()
         );
@@ -151,7 +151,7 @@ fn main() {
     rune::prewarm_gpu();
     rune::set_app_id(APP_ID);
     let spec = AppSpec {
-        title: "Rune Notes",
+        title: "Cairn",
         size: (1280.0, 820.0),
         min_size: Some((960.0, 620.0)),
         init: workspace::Workspace::load,

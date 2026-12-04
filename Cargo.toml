@@ -1,10 +1,10 @@
 [package]
-name = "rune-notes"
+name = "cairn"
 version = "0.1.0"
 edition = "2024"
 license = "MIT"
 readme = "README.md"
-authors = ["Rune Notes contributors"]
+authors = ["Cairn contributors"]
 rust-version = "1.99"
 keywords = ["markdown", "notes", "canvas", "rune"]
 categories = ["gui", "text-editors"]

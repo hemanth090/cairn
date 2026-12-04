@@ -1,6 +1,6 @@
-# Rune Notes
+# Cairn
 
-[![CI](https://github.com/hemanth090/rune-notes/actions/workflows/ci.yml/badge.svg)](https://github.com/hemanth090/rune-notes/actions/workflows/ci.yml)
+[![CI](https://github.com/hemanth090/cairn/actions/workflows/ci.yml/badge.svg)](https://github.com/hemanth090/cairn/actions/workflows/ci.yml)
 
 A local-first Markdown workspace with a spatial canvas, built in Rust on the
 [Rune](https://github.com/anomalyco/rune) UI framework.
@@ -27,7 +27,7 @@ Requirements for source builds:
 
 ```sh
 cargo build --release
-./target/release/rune-notes
+./target/release/cairn
 ```
 
 The first build fetches the pinned Rune revision and its patched text/graphics
@@ -37,7 +37,7 @@ dependencies. Rune is pre-release; `Cargo.toml`, `Cargo.lock`, and every
 Check the build without opening a window:
 
 ```sh
-./target/release/rune-notes --version
+./target/release/cairn --version
 ```
 
 ### macOS app bundle
@@ -46,24 +46,26 @@ Check the build without opening a window:
 ./scripts/package-macos.sh
 ```
 
-This produces an unsigned `dist/Rune Notes.app` and `dist/RuneNotes-<version>-macos.zip`.
+This produces an unsigned `dist/Cairn.app` and `dist/Cairn-<version>-macos.zip`.
 Source builds are not notarized; right-click → Open on first launch if Gatekeeper
 asks. The bundled build targets macOS 13+ on Apple silicon.
 
 ## Vault
 
-Default vault: `~/Documents/RuneNotes`.
+Default vault: `~/Documents/Cairn`.
 
 Choose another with either:
 
 ```sh
-RUNE_NOTES_VAULT="$HOME/Notes" cargo run --release
+CAIRN_VAULT="$HOME/Notes" cargo run --release
 cargo run --release -- --vault "$HOME/Notes"
 ```
 
 You can also switch vaults from the command palette (`Cmd/Ctrl K` → **Switch
 vault…**). The choice is persisted in the platform config directory. The first
-launch creates `inbox.md`, `keyboard-shortcuts.md`, and `.canvas.json`.
+launch creates `inbox.md`, `keyboard-shortcuts.md`, and `.canvas.json`. Existing
+folders can be opened with **Switch vault…** or `--vault`; the app does not move
+or upload them.
 
 ### Data and privacy
 
@@ -135,8 +137,8 @@ cargo build --release
 Headless visual checks use the real Rune renderer:
 
 ```sh
-RUNE_DIRS_ROOT=/tmp/rune-notes-config \
-RUNE_NOTES_VAULT=/tmp/rune-notes-qa \
+RUNE_DIRS_ROOT=/tmp/cairn-config \
+CAIRN_VAULT=/tmp/cairn-qa \
   cargo run -- --scene inbox --snap /tmp/inbox.png --size 1280x820 --settle
 ```
 
@@ -181,7 +183,7 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md). Security reports go through
 
 ## License
 
-MIT © Rune Notes contributors. See [LICENSE](LICENSE).
+MIT © Cairn contributors. See [LICENSE](LICENSE).
 
 Rune, the bundled Inter and IBM Plex Mono fonts, and transitive dependencies
 carry their own licenses. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

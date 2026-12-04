@@ -268,7 +268,7 @@ fn schedule_save(waker: &Option<Waker>, delay: Duration) {
     let Some(waker) = waker.clone() else {
         return;
     };
-    let _ = rune::task::spawn("rune-notes-save", move || {
+    let _ = rune::task::spawn("cairn-save", move || {
         std::thread::sleep(delay);
         waker();
     });
@@ -357,7 +357,7 @@ fn toolbar(state: &Workspace, cx: &Cx<Workspace>, k: &Kit) -> Toolbar {
             if state.mode == Mode::Canvas {
                 "Canvas".into()
             } else {
-                "Rune Notes".into()
+                "Cairn".into()
             }
         });
 
@@ -376,10 +376,7 @@ fn toolbar(state: &Workspace, cx: &Cx<Workspace>, k: &Kit) -> Toolbar {
         .variant(IconButtonVariant::Ghost)
         .control_size(ControlSize::Regular)
         .label("Command palette")
-        .help(format!(
-            "Command palette — {}",
-            crate::shortcuts::chord("K")
-        ))
+        .help(format!("Command palette: {}", crate::shortcuts::chord("K")))
         .on_press_tx(|s: &mut Workspace, tx| s.open_palette(tx))
         .build(k);
     Toolbar::new()
@@ -409,7 +406,7 @@ fn sidebar(state: &Workspace, k: &Kit) -> El {
         .variant(IconButtonVariant::Ghost)
         .control_size(ControlSize::Regular)
         .label("New note")
-        .help(format!("New note — {}", crate::shortcuts::chord("N")))
+        .help(format!("New note: {}", crate::shortcuts::chord("N")))
         .on_press_tx(|s: &mut Workspace, tx| s.new_note(tx))
         .build(k);
     let header = SidebarHeader::new("Notes")
@@ -831,10 +828,10 @@ fn build_dialogs(state: &Workspace, k: &Kit, layer: &mut Vec<El>) {
             .variant(ButtonVariant::Ghost)
             .control_size(ControlSize::Regular)
             .on_press_tx(move |_s: &mut Workspace, tx| {
-                tx.copy(format!("Rune Notes {version}"));
+                tx.copy(format!("Cairn {version}"));
             })
             .build(k);
-        Dialog::new("about", "Rune Notes")
+        Dialog::new("about", "Cairn")
             .description("A local-first Markdown workspace with a spatial canvas.")
             .width(460.0)
             .fit()
@@ -2542,14 +2539,14 @@ fn canvas_hud(state: &Workspace, k: &Kit, viewport: [f32; 2]) -> El {
         .variant(IconButtonVariant::Ghost)
         .control_size(ControlSize::Small)
         .label("Zoom out")
-        .help(format!("Zoom out — {}", crate::shortcuts::chord("-")))
+        .help(format!("Zoom out: {}", crate::shortcuts::chord("-")))
         .on_press_tx(|s: &mut Workspace, tx| s.zoom_canvas(0.9, tx))
         .build(k);
     let plus = IconButton::new(&icons::PLUS)
         .variant(IconButtonVariant::Ghost)
         .control_size(ControlSize::Small)
         .label("Zoom in")
-        .help(format!("Zoom in — {}", crate::shortcuts::chord("+")))
+        .help(format!("Zoom in: {}", crate::shortcuts::chord("+")))
         .on_press_tx(|s: &mut Workspace, tx| s.zoom_canvas(1.1, tx))
         .build(k);
     let separator = el().size(1.0, 18.0).fill(k.c.border_muted);

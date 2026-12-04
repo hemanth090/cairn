@@ -271,23 +271,23 @@ impl AppConfig {
 }
 
 pub fn config_path() -> PathBuf {
-    if let Some(dirs) = rune::dirs::AppDirs::new("com.rune.notes") {
+    if let Some(dirs) = rune::dirs::AppDirs::new("com.cairn.notes") {
         dirs.config().join("config.json")
     } else if let Some(home) = rune::dirs::home() {
-        home.join(".config/rune-notes/config.json")
+        home.join(".config/cairn/config.json")
     } else {
-        PathBuf::from(".rune-notes-config.json")
+        PathBuf::from(".cairn-config.json")
     }
 }
 
 pub fn default_vault_path() -> PathBuf {
     rune::dirs::home()
-        .map(|home| home.join("Documents").join("RuneNotes"))
-        .unwrap_or_else(|| PathBuf::from("RuneNotes"))
+        .map(|home| home.join("Documents").join("Cairn"))
+        .unwrap_or_else(|| PathBuf::from("Cairn"))
 }
 
 fn env_vault() -> Option<PathBuf> {
-    std::env::var_os("RUNE_NOTES_VAULT")
+    std::env::var_os("CAIRN_VAULT")
         .map(PathBuf::from)
         .filter(|p| !p.as_os_str().is_empty())
 }

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Builds Rune Notes.app and a distributable zip. Unsigned: intended for source
+# Builds Cairn.app and a distributable zip. Unsigned: intended for source
 # builds and GitHub releases, not Mac App Store submission.
 set -euo pipefail
 
@@ -8,13 +8,13 @@ export MACOSX_DEPLOYMENT_TARGET="${MACOSX_DEPLOYMENT_TARGET:-13.0}"
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT"
 VERSION="$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -1)"
-APP="dist/Rune Notes.app"
-ZIP="dist/RuneNotes-${VERSION}-macos.zip"
+APP="dist/Cairn.app"
+ZIP="dist/Cairn-${VERSION}-macos.zip"
 
 cargo build --release --locked
 rm -rf "$APP" "$ZIP"
 mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
-cp target/release/rune-notes "$APP/Contents/MacOS/rune-notes"
+cp target/release/cairn "$APP/Contents/MacOS/cairn"
 cp packaging/AppIcon.icns "$APP/Contents/Resources/AppIcon.icns"
 cp LICENSE THIRD_PARTY_NOTICES.md "$APP/Contents/Resources/"
 mkdir -p "$APP/Contents/Resources/licenses"

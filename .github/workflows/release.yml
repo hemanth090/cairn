@@ -18,6 +18,7 @@ jobs:
       - uses: dtolnay/rust-toolchain@1.99.1
       - uses: Swatinem/rust-cache@v2
       - run: ./scripts/package-macos.sh
+      - run: tar -czf "dist/cairn-${GITHUB_REF_NAME}-macos.tar.gz" -C target/release cairn
       - run: |
           cd dist
           shasum -a 256 *.zip *.tar.gz > SHA256SUMS.txt

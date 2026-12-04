@@ -18,7 +18,7 @@ use crate::model::{CanvasDocument, CanvasNode, Note, NoteId};
 pub use atomic::atomic_write;
 pub use index::{SearchHit, SearchIndex};
 
-const STARTER_MARKER: &str = ".rune-notes-initialized";
+const STARTER_MARKER: &str = ".cairn-initialized";
 pub const CANVAS_FILE: &str = ".canvas.json";
 
 pub struct Vault {
@@ -769,8 +769,7 @@ mod tests {
     use super::*;
 
     fn temp_vault(name: &str) -> PathBuf {
-        let dir =
-            std::env::temp_dir().join(format!("rune-notes-test-{}-{name}", std::process::id()));
+        let dir = std::env::temp_dir().join(format!("cairn-test-{}-{name}", std::process::id()));
         let _ = fs::remove_dir_all(&dir);
         dir
     }

@@ -130,7 +130,7 @@ impl PaletteState {
                 PaletteAction::SwitchVault,
             ),
             (
-                "About Rune Notes",
+                "About Cairn",
                 "Version, license and build information",
                 String::new(),
                 &rune_theme_opencode::icons::HELP,

@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for helping make Rune Notes better.
+Thanks for helping make Cairn better.
 
 ## Development
 
@@ -46,7 +46,7 @@ cargo install cargo-about --locked --features cli
 Also render a headless check when changing UI:
 
 ```sh
-RUNE_NOTES_VAULT=/tmp/rune-notes-qa \
+CAIRN_VAULT=/tmp/cairn-qa \
   cargo run -- --scene inbox --snap /tmp/inbox.png --size 1280x820 --settle
 ```
 

@@ -518,6 +518,18 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "776dfebd015e2d8732c684a2c71003674ccb49457b539b9e82151ba38e96dd7c"
 
 [[package]]
+name = "cairn"
+version = "0.1.0"
+dependencies = [
+ "notify",
+ "rune",
+ "rune-kit",
+ "rune-theme-opencode",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
 name = "calloop"
 version = "0.13.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2975,18 +2987,6 @@ dependencies = [
 name = "rune-motion"
 version = "0.1.0"
 source = "git+https://github.com/anomalyco/rune?rev=579565039d2920c60641f24608928ddd0286ee68#579565039d2920c60641f24608928ddd0286ee68"
-
-[[package]]
-name = "rune-notes"
-version = "0.1.0"
-dependencies = [
- "notify",
- "rune",
- "rune-kit",
- "rune-theme-opencode",
- "serde",
- "serde_json",
-]
 
 [[package]]
 name = "rune-spell"

@@ -1,6 +1,6 @@
 # Releasing
 
-Rune Notes ships from GitHub Releases. The workflow in
+Cairn ships from GitHub Releases. The workflow in
 `.github/workflows/release.yml` builds, packages, checksums, and attaches the
 macOS artifact when a `v*` tag is pushed.
 
@@ -16,7 +16,7 @@ macOS artifact when a `v*` tag is pushed.
    ./scripts/package-macos.sh
    ```
 
-3. Launch `dist/Rune Notes.app` once and open a temporary vault.
+3. Launch `dist/Cairn.app` once and open a temporary vault.
 4. Commit, tag, and push:
 
    ```sh

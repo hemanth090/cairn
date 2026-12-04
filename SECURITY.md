@@ -1,6 +1,6 @@
 # Security
 
-Rune Notes is local-first. It does not make network requests, does not contain
+Cairn is local-first. It does not make network requests, does not contain
 telemetry, and stores notes as plain Markdown files in a folder you choose.
 
 ## Supported versions
