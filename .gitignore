@@ -1,0 +1,8 @@
+/target
+.DS_Store
+*.swp
+dist/
+.trash/
+
+# Local artifact from an earlier project; not part of this repository.
+/ascii-notes/
