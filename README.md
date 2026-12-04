@@ -1,5 +1,7 @@
 # Rune Notes
 
+[![CI](https://github.com/hemanth090/rune-notes/actions/workflows/ci.yml/badge.svg)](https://github.com/hemanth090/rune-notes/actions/workflows/ci.yml)
+
 A local-first Markdown workspace with a spatial canvas, built in Rust on the
 [Rune](https://github.com/anomalyco/rune) UI framework.
 
